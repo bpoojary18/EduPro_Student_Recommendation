@@ -1,0 +1,2569 @@
+UserID,TotalCourses,AverageSpending,AverageCourseRating,EnrollmentFrequency,UniqueCategories,AdvancedCourses,PreferredCategory,PreferredLevel,AverageCoursesPerCategory,DiversityScore,LearningDepthIndex,Cluster
+U00002,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00003,8,45.735,2.98125,8,6,3,Marketing,Advanced,1.3333333333333333,0.75,0.375,1
+U00004,11,69.96909090909091,3.4200000000000004,11,7,2,Artificial Intelligence,Intermediate,1.5714285714285714,0.6363636363636364,0.18181818181818182,1
+U00005,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U00007,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00008,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00009,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00010,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00011,2,149.785,3.205,2,2,1,Data Science,Advanced,1.0,1.0,0.5,0
+U00012,2,163.995,1.5150000000000001,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U00013,9,66.41111111111111,2.856666666666667,9,6,3,Machine Learning,Advanced,1.5,0.6666666666666666,0.3333333333333333,1
+U00014,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00015,9,47.27111111111111,2.658888888888889,9,8,3,Digital Marketing,Beginner,1.125,0.8888888888888888,0.3333333333333333,1
+U00016,1,0.0,4.79,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U00017,2,481.59,4.645,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00018,12,95.00333333333333,2.9791666666666665,12,8,4,Artificial Intelligence,Beginner,1.5,0.6666666666666666,0.3333333333333333,1
+U00020,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00021,2,88.67,3.135,2,2,2,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U00022,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U00023,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U00024,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00025,4,29.76,2.605,4,4,2,Finance,Advanced,1.0,1.0,0.5,0
+U00027,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00028,11,92.06,2.939090909090909,11,9,4,Finance,Advanced,1.2222222222222223,0.8181818181818182,0.36363636363636365,1
+U00029,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U00032,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U00033,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00034,2,124.05,2.67,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00035,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00037,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U00038,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00039,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U00040,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00041,2,163.01,3.5650000000000004,2,2,0,Business,Beginner,1.0,1.0,0.0,0
+U00043,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U00044,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00045,13,76.72307692307692,3.3923076923076922,13,8,2,Project Management,Beginner,1.625,0.6153846153846154,0.15384615384615385,1
+U00046,1,0.0,1.13,1,1,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U00047,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00048,10,35.689,3.28,10,9,2,Design,Beginner,1.1111111111111112,0.9,0.2,1
+U00049,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00050,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00051,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U00052,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00054,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00055,14,48.64142857142857,2.972857142857143,14,9,8,Marketing,Advanced,1.5555555555555556,0.6428571428571429,0.5714285714285714,1
+U00056,2,0.0,2.745,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U00057,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00058,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U00059,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U00060,2,26.93,3.285,2,1,0,Finance,Beginner,2.0,0.5,0.0,1
+U00061,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00063,2,149.785,3.31,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00064,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00065,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00066,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U00068,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00069,2,0.0,3.67,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U00070,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U00071,11,32.444545454545455,3.01,11,6,2,Programming,Beginner,1.8333333333333333,0.5454545454545454,0.18181818181818182,1
+U00072,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U00073,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00074,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00076,3,157.42666666666665,3.75,3,3,1,Business,Beginner,1.0,1.0,0.3333333333333333,0
+U00077,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U00078,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U00080,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00081,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00082,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U00083,10,57.93300000000001,3.254,10,8,3,Marketing,Intermediate,1.25,0.8,0.3,1
+U00084,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U00085,10,87.275,2.8869999999999996,10,6,2,Cybersecurity,Beginner,1.6666666666666667,0.6,0.2,1
+U00086,2,26.93,2.2350000000000003,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U00087,3,0.0,4.506666666666667,3,3,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U00088,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00089,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U00092,4,148.7025,2.7175000000000002,4,4,2,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U00093,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U00094,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00095,1,248.1,1.2,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00096,2,0.0,2.075,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00097,2,0.0,2.0949999999999998,2,2,2,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U00098,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00099,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00100,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00101,1,89.59,2.68,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U00103,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00105,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00107,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00108,2,0.0,2.965,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U00109,10,38.185,3.0,10,9,1,Data Science,Beginner,1.1111111111111112,0.9,0.1,1
+U00111,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00112,9,5.984444444444445,3.3455555555555554,9,6,3,Data Science,Advanced,1.5,0.6666666666666666,0.3333333333333333,1
+U00113,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U00114,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U00115,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U00116,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00117,9,151.0811111111111,3.442222222222222,9,7,3,Cybersecurity,Beginner,1.2857142857142858,0.7777777777777778,0.3333333333333333,1
+U00118,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00119,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00120,2,207.755,3.215,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00121,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00122,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U00123,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00124,2,230.245,2.175,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U00125,2,163.01,2.25,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U00126,11,95.15272727272726,3.452727272727273,11,7,3,Machine Learning,Beginner,1.5714285714285714,0.6363636363636364,0.2727272727272727,1
+U00127,2,243.96,4.215,2,2,2,Business,Advanced,1.0,1.0,1.0,0
+U00128,11,156.73272727272726,3.1263636363636365,11,7,4,Data Science,Advanced,1.5714285714285714,0.6363636363636364,0.36363636363636365,1
+U00129,2,207.755,3.885,2,2,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U00130,1,248.1,1.2,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00133,10,38.531,2.946,10,6,5,Marketing,Advanced,1.6666666666666667,0.6,0.5,1
+U00134,7,72.37,3.4,7,5,3,Design,Advanced,1.4,0.7142857142857143,0.42857142857142855,1
+U00135,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00136,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00137,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U00138,2,0.0,1.8699999999999999,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U00139,3,82.7,1.4433333333333334,3,3,1,Artificial Intelligence,Beginner,1.0,1.0,0.3333333333333333,0
+U00140,2,26.93,3.5650000000000004,2,2,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00141,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00142,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00143,2,88.67,4.415,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U00144,8,75.87,3.4375,8,7,2,Finance,Intermediate,1.1428571428571428,0.875,0.25,1
+U00145,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U00147,8,90.42500000000001,2.645,8,7,3,Design,Advanced,1.1428571428571428,0.875,0.375,1
+U00148,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00149,9,46.16777777777778,3.1644444444444444,9,8,4,Machine Learning,Advanced,1.125,0.8888888888888888,0.4444444444444444,1
+U00150,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U00151,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00152,7,0.0,3.327142857142857,7,7,1,Artificial Intelligence,Beginner,1.0,1.0,0.14285714285714285,0
+U00153,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00154,1,248.1,1.2,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00155,2,0.0,3.71,2,2,0,Finance,Beginner,1.0,1.0,0.0,0
+U00156,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U00157,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00158,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00159,2,26.93,2.1,2,2,0,Finance,Beginner,1.0,1.0,0.0,0
+U00161,9,67.28888888888889,2.9955555555555557,9,6,4,Business,Advanced,1.5,0.6666666666666666,0.4444444444444444,1
+U00162,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U00163,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00164,2,0.0,3.2700000000000005,2,1,1,Machine Learning,Advanced,2.0,0.5,0.5,1
+U00165,4,104.955,2.995,4,4,1,Artificial Intelligence,Intermediate,1.0,1.0,0.25,0
+U00166,8,31.11,3.14,8,5,1,Data Science,Beginner,1.6,0.625,0.125,1
+U00168,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U00169,11,10.821818181818182,2.769090909090909,11,10,5,Design,Advanced,1.1,0.9090909090909091,0.45454545454545453,1
+U00170,3,0.0,2.72,3,3,0,Programming,Beginner,1.0,1.0,0.0,0
+U00171,2,0.0,4.0649999999999995,2,1,0,Project Management,Beginner,2.0,0.5,0.0,1
+U00173,11,99.5290909090909,3.139090909090909,11,8,1,Artificial Intelligence,Beginner,1.375,0.7272727272727273,0.09090909090909091,1
+U00175,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00176,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U00177,11,116.2218181818182,3.0354545454545456,11,8,3,Finance,Beginner,1.375,0.7272727272727273,0.2727272727272727,1
+U00178,10,11.904,3.4579999999999997,10,9,2,Data Science,Beginner,1.1111111111111112,0.9,0.2,1
+U00179,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U00180,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U00182,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00183,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U00184,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U00185,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00186,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U00187,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00189,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U00190,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00191,11,205.33636363636361,4.001818181818182,11,8,3,Digital Marketing,Beginner,1.375,0.7272727272727273,0.2727272727272727,1
+U00192,10,64.218,3.6119999999999997,10,8,2,Project Management,Beginner,1.25,0.8,0.2,1
+U00193,1,0.0,4.79,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U00194,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00195,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U00196,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00197,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00198,9,83.82444444444445,3.0077777777777777,9,6,2,Finance,Beginner,1.5,0.6666666666666666,0.2222222222222222,1
+U00199,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U00200,3,89.90333333333332,4.113333333333333,3,3,3,Design,Advanced,1.0,1.0,1.0,0
+U00201,3,230.62666666666667,2.676666666666667,3,3,1,Artificial Intelligence,Advanced,1.0,1.0,0.3333333333333333,0
+U00203,2,163.01,3.005,2,2,0,Business,Beginner,1.0,1.0,0.0,0
+U00205,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00206,1,89.59,2.68,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U00207,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00208,10,41.803,2.948,10,7,4,Data Science,Beginner,1.4285714285714286,0.7,0.4,1
+U00209,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00210,2,18.945,1.5150000000000001,2,2,1,Machine Learning,Advanced,1.0,1.0,0.5,0
+U00211,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U00212,2,0.0,4.265,2,2,0,Programming,Beginner,1.0,1.0,0.0,0
+U00213,2,149.785,4.23,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00215,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U00216,11,55.054545454545455,3.4481818181818182,11,8,4,Business,Beginner,1.375,0.7272727272727273,0.36363636363636365,1
+U00217,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00219,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U00220,11,27.233636363636364,3.6954545454545453,11,8,3,Programming,Beginner,1.375,0.7272727272727273,0.2727272727272727,1
+U00222,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00223,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00225,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00227,2,0.0,4.305,2,2,0,Design,Beginner,1.0,1.0,0.0,0
+U00229,2,0.0,2.73,2,2,1,Data Science,Advanced,1.0,1.0,0.5,0
+U00231,2,106.585,3.52,2,2,2,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U00232,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U00234,2,163.01,3.74,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U00235,3,157.42666666666665,3.856666666666667,3,2,1,Programming,Beginner,1.5,0.6666666666666666,0.3333333333333333,1
+U00238,8,166.02,3.125,8,7,5,Data Science,Advanced,1.1428571428571428,0.875,0.625,1
+U00239,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00240,2,0.0,3.33,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U00241,2,0.0,4.2700000000000005,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U00242,2,133.465,3.285,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U00243,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U00244,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00245,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U00246,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00247,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U00248,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U00249,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00250,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00251,7,122.39714285714285,3.197142857142857,7,7,1,Artificial Intelligence,Beginner,1.0,1.0,0.14285714285714285,0
+U00252,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00253,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U00254,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U00255,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00256,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U00259,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00260,14,174.65714285714284,3.04,14,9,6,Design,Advanced,1.5555555555555556,0.6428571428571429,0.42857142857142855,1
+U00263,2,0.0,3.15,2,2,0,Finance,Beginner,1.0,1.0,0.0,0
+U00264,2,0.0,4.325,2,2,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00265,13,160.60384615384615,3.4723076923076923,13,8,4,Digital Marketing,Intermediate,1.625,0.6153846153846154,0.3076923076923077,1
+U00266,1,212.39,3.15,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U00267,4,226.6325,3.0325,4,3,2,Business,Advanced,1.3333333333333333,0.75,0.5,1
+U00268,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00269,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00270,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00271,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00272,11,67.11818181818181,3.0518181818181818,11,6,6,Digital Marketing,Advanced,1.8333333333333333,0.5454545454545454,0.5454545454545454,1
+U00273,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00274,2,88.67,3.52,2,2,2,Business,Advanced,1.0,1.0,1.0,0
+U00276,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00277,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U00278,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00279,3,98.33999999999999,2.6833333333333336,3,3,3,Data Science,Advanced,1.0,1.0,1.0,0
+U00280,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00281,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U00282,11,68.10181818181819,2.444545454545455,11,8,7,Business,Advanced,1.375,0.7272727272727273,0.6363636363636364,1
+U00283,2,0.0,2.8600000000000003,2,2,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00284,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00285,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00286,2,0.0,2.435,2,1,1,Web Development,Advanced,2.0,0.5,0.5,1
+U00287,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00288,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00289,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00290,3,19.106666666666666,4.430000000000001,3,3,1,Digital Marketing,Advanced,1.0,1.0,0.3333333333333333,0
+U00291,3,92.12333333333333,3.6966666666666668,3,3,1,Artificial Intelligence,Advanced,1.0,1.0,0.3333333333333333,0
+U00292,9,107.2911111111111,2.961111111111111,9,8,3,Project Management,Intermediate,1.125,0.8888888888888888,0.3333333333333333,1
+U00293,9,158.4111111111111,2.577777777777778,9,8,4,Web Development,Advanced,1.125,0.8888888888888888,0.4444444444444444,1
+U00294,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U00295,1,0.0,1.13,1,1,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U00296,2,88.67,3.67,2,2,1,Digital Marketing,Advanced,1.0,1.0,0.5,0
+U00297,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00298,12,145.3375,3.3233333333333337,12,6,4,Business,Intermediate,2.0,0.5,0.3333333333333333,1
+U00301,12,59.21083333333333,2.8966666666666665,12,9,3,Programming,Intermediate,1.3333333333333333,0.75,0.25,1
+U00302,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00303,13,83.53384615384616,2.98,12,7,6,Machine Learning,Advanced,1.8571428571428572,0.5384615384615384,0.46153846153846156,1
+U00304,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U00307,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U00308,3,163.63333333333333,3.5033333333333334,3,3,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00309,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00310,5,23.536,3.468,5,4,2,Data Science,Advanced,1.25,0.8,0.4,1
+U00311,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00312,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00313,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U00314,2,0.0,2.54,2,2,0,Programming,Beginner,1.0,1.0,0.0,0
+U00315,7,90.68999999999998,3.69,7,7,2,Artificial Intelligence,Beginner,1.0,1.0,0.2857142857142857,0
+U00316,2,0.0,3.87,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00317,3,19.106666666666666,3.813333333333333,3,3,2,Cybersecurity,Advanced,1.0,1.0,0.6666666666666666,0
+U00319,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U00320,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U00321,10,106.072,2.339,10,8,2,Artificial Intelligence,Beginner,1.25,0.8,0.2,1
+U00322,11,15.718181818181819,3.2418181818181817,10,7,1,Data Science,Beginner,1.5714285714285714,0.6363636363636364,0.09090909090909091,1
+U00323,13,72.93923076923078,3.273076923076923,13,7,6,Cybersecurity,Advanced,1.8571428571428572,0.5384615384615384,0.46153846153846156,1
+U00324,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00325,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00326,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U00327,3,0.0,4.083333333333333,3,3,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U00328,13,101.52999999999999,3.1538461538461537,12,7,2,Programming,Beginner,1.8571428571428572,0.5384615384615384,0.15384615384615385,1
+U00329,11,118.76363636363635,3.0672727272727274,11,7,1,Data Science,Beginner,1.5714285714285714,0.6363636363636364,0.09090909090909091,1
+U00330,11,86.75999999999999,2.8654545454545453,11,6,3,Marketing,Intermediate,1.8333333333333333,0.5454545454545454,0.2727272727272727,1
+U00331,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00332,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00333,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U00334,9,44.852222222222224,2.7411111111111115,9,7,3,Data Science,Beginner,1.2857142857142858,0.7777777777777778,0.3333333333333333,1
+U00335,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U00337,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U00338,12,69.3975,3.355,11,7,2,Data Science,Beginner,1.7142857142857142,0.5833333333333334,0.16666666666666666,1
+U00339,11,164.66,3.13,11,7,4,Finance,Beginner,1.5714285714285714,0.6363636363636364,0.36363636363636365,1
+U00340,11,27.30454545454545,3.189090909090909,11,8,3,Business,Beginner,1.375,0.7272727272727273,0.2727272727272727,1
+U00341,1,0.0,4.79,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U00342,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U00343,1,0.0,1.13,1,1,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U00344,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00345,14,97.65785714285714,3.6792857142857143,13,9,5,Artificial Intelligence,Beginner,1.5555555555555556,0.6428571428571429,0.35714285714285715,1
+U00346,3,108.67333333333333,3.3699999999999997,3,3,0,Business,Intermediate,1.0,1.0,0.0,0
+U00347,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U00348,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00349,1,0.0,1.13,1,1,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U00350,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U00351,9,86.34444444444445,3.0366666666666666,8,7,4,Digital Marketing,Advanced,1.2857142857142858,0.7777777777777778,0.4444444444444444,1
+U00352,9,67.28888888888889,2.9955555555555557,9,7,4,Data Science,Advanced,1.2857142857142858,0.7777777777777778,0.4444444444444444,1
+U00353,7,0.0,3.532857142857143,7,7,2,Business,Beginner,1.0,1.0,0.2857142857142857,0
+U00354,2,0.0,4.550000000000001,2,1,0,Digital Marketing,Beginner,2.0,0.5,0.0,1
+U00356,12,48.439166666666665,3.065,12,9,7,Artificial Intelligence,Advanced,1.3333333333333333,0.75,0.5833333333333334,1
+U00357,12,139.89,3.295,12,8,3,Artificial Intelligence,Beginner,1.5,0.6666666666666666,0.25,1
+U00358,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00359,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00360,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00361,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U00362,10,111.303,3.179,10,8,6,Data Science,Advanced,1.25,0.8,0.6,1
+U00364,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U00365,8,40.3675,2.2875,8,6,3,Finance,Advanced,1.3333333333333333,0.75,0.375,1
+U00366,2,0.0,3.545,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00367,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00368,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00369,4,0.0,2.665,4,4,3,Business,Advanced,1.0,1.0,0.75,0
+U00370,1,119.04,2.75,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00371,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00372,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00376,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U00378,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00379,9,212.38777777777779,3.0055555555555555,9,7,2,Business,Beginner,1.2857142857142858,0.7777777777777778,0.2222222222222222,1
+U00380,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00381,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00382,2,197.13,2.115,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U00383,12,124.255,2.5366666666666666,12,9,4,Artificial Intelligence,Beginner,1.3333333333333333,0.75,0.3333333333333333,1
+U00384,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00385,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U00386,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U00387,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00388,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00390,3,0.0,3.1266666666666665,3,2,1,Web Development,Beginner,1.5,0.6666666666666666,0.3333333333333333,1
+U00391,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00392,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U00393,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U00394,9,4.21,2.537777777777778,8,7,3,Programming,Beginner,1.2857142857142858,0.7777777777777778,0.3333333333333333,1
+U00397,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00398,2,0.0,3.6850000000000005,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U00399,8,121.7075,3.46875,8,6,3,Artificial Intelligence,Advanced,1.3333333333333333,0.75,0.375,1
+U00400,2,0.0,2.83,2,2,1,Machine Learning,Advanced,1.0,1.0,0.5,0
+U00401,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00402,2,0.0,2.13,2,2,2,Finance,Advanced,1.0,1.0,1.0,0
+U00403,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00404,10,133.16500000000002,3.293,10,8,4,Finance,Advanced,1.25,0.8,0.4,1
+U00405,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U00406,12,113.63166666666666,3.075833333333333,12,9,4,Business,Beginner,1.3333333333333333,0.75,0.3333333333333333,1
+U00407,9,132.4711111111111,3.9522222222222223,9,7,1,Artificial Intelligence,Intermediate,1.2857142857142858,0.7777777777777778,0.1111111111111111,1
+U00408,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00409,2,0.0,2.85,2,2,1,Finance,Advanced,1.0,1.0,0.5,0
+U00411,9,87.74111111111112,3.2055555555555557,9,5,5,Marketing,Advanced,1.8,0.5555555555555556,0.5555555555555556,1
+U00412,3,39.22666666666667,3.5066666666666664,3,3,1,Data Science,Advanced,1.0,1.0,0.3333333333333333,0
+U00413,2,236.14,4.335,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U00415,9,76.36777777777777,3.368888888888889,9,4,4,Finance,Advanced,2.25,0.4444444444444444,0.4444444444444444,1
+U00416,2,0.0,2.925,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00417,2,0.0,2.92,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00418,2,18.945,1.2149999999999999,2,2,1,Machine Learning,Advanced,1.0,1.0,0.5,0
+U00419,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00420,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U00422,2,142.525,2.17,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U00423,8,178.54,3.27,8,4,2,Artificial Intelligence,Beginner,2.0,0.5,0.25,1
+U00424,10,88.57300000000001,3.3579999999999997,10,6,5,Artificial Intelligence,Advanced,1.6666666666666667,0.6,0.5,1
+U00425,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00426,2,236.14,4.84,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U00427,10,53.662,3.3810000000000002,10,7,1,Artificial Intelligence,Intermediate,1.4285714285714286,0.7,0.1,1
+U00428,1,0.0,2.98,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U00429,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00430,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00432,1,0.0,4.79,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U00433,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00434,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U00435,1,119.04,2.75,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00436,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00437,2,0.0,3.675,2,2,1,Project Management,Advanced,1.0,1.0,0.5,0
+U00438,12,52.77166666666667,3.471666666666667,12,8,7,Cybersecurity,Advanced,1.5,0.6666666666666666,0.5833333333333334,1
+U00441,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00444,8,73.8425,3.745,8,6,4,Data Science,Advanced,1.3333333333333333,0.75,0.5,1
+U00445,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U00446,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U00448,3,0.0,3.8366666666666673,3,2,0,Cybersecurity,Intermediate,1.5,0.6666666666666666,0.0,1
+U00449,10,132.804,2.995,10,8,4,Data Science,Advanced,1.25,0.8,0.4,1
+U00450,7,131.4385714285714,3.1614285714285715,7,7,3,Business,Advanced,1.0,1.0,0.42857142857142855,0
+U00451,1,248.1,1.2,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00452,2,28.66,3.165,2,2,2,Finance,Advanced,1.0,1.0,1.0,0
+U00453,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00454,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00455,2,0.0,3.645,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00456,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00457,1,0.0,4.79,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U00458,4,51.8175,3.0324999999999998,4,4,2,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U00460,1,415.51,3.11,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U00461,2,245.45,4.640000000000001,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00462,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U00463,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00464,10,102.40599999999999,2.876,10,6,2,Design,Beginner,1.6666666666666667,0.6,0.2,1
+U00465,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00466,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U00467,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U00468,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U00469,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00471,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00473,3,114.20333333333333,3.0966666666666662,3,3,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U00475,2,138.185,2.87,2,2,1,Data Science,Advanced,1.0,1.0,0.5,0
+U00476,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00477,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00478,2,28.66,3.2350000000000003,2,2,1,Machine Learning,Advanced,1.0,1.0,0.5,0
+U00479,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U00482,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U00483,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00484,2,0.0,2.725,2,2,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00486,2,0.0,4.09,2,2,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U00487,2,0.0,3.335,2,1,0,Data Science,Beginner,2.0,0.5,0.0,1
+U00488,1,119.04,2.75,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00489,2,197.13,1.24,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U00490,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00491,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00492,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U00493,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00494,11,91.54545454545455,3.210909090909091,11,9,5,Artificial Intelligence,Advanced,1.2222222222222223,0.8181818181818182,0.45454545454545453,1
+U00495,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U00497,2,0.0,2.92,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00498,3,0.0,4.073333333333333,3,3,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U00499,1,415.51,3.11,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U00500,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00501,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00502,2,0.39,3.87,2,2,1,Machine Learning,Advanced,1.0,1.0,0.5,0
+U00504,2,0.0,3.625,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U00505,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00506,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00507,2,88.67,3.455,2,2,1,Data Science,Advanced,1.0,1.0,0.5,0
+U00508,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00509,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U00510,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00511,1,0.0,2.98,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U00512,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U00513,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00514,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00515,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00516,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U00517,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00519,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00521,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00522,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U00523,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00524,1,119.04,2.75,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00525,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U00527,1,0.0,2.98,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U00528,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00529,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U00530,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U00531,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00532,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00533,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00534,3,59.11333333333334,2.6666666666666665,3,3,2,Digital Marketing,Advanced,1.0,1.0,0.6666666666666666,0
+U00535,2,207.755,3.52,2,2,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U00536,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00537,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U00538,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00539,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00541,3,110.02333333333333,3.39,3,3,3,Data Science,Advanced,1.0,1.0,1.0,0
+U00542,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00543,10,131.73600000000002,3.045,10,7,2,Artificial Intelligence,Intermediate,1.4285714285714286,0.7,0.2,1
+U00545,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00546,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00547,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U00548,11,174.73181818181817,2.8736363636363635,11,8,4,Business,Intermediate,1.375,0.7272727272727273,0.36363636363636365,1
+U00549,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U00550,2,0.0,2.6399999999999997,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U00551,3,78.22,4.093333333333334,3,3,2,Data Science,Advanced,1.0,1.0,0.6666666666666666,0
+U00552,1,0.0,1.13,1,1,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U00553,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00554,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U00556,11,71.93181818181819,3.6818181818181817,11,9,4,Machine Learning,Beginner,1.2222222222222223,0.8181818181818182,0.36363636363636365,1
+U00557,2,0.39,4.34,2,2,2,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00558,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U00559,10,71.921,2.4050000000000002,10,9,4,Data Science,Beginner,1.1111111111111112,0.9,0.4,1
+U00560,2,395.235,4.145,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00562,11,89.59,2.5854545454545454,10,9,4,Finance,Beginner,1.2222222222222223,0.8181818181818182,0.36363636363636365,1
+U00563,2,0.0,3.22,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U00565,2,124.05,1.67,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00566,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00567,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U00568,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00569,7,74.7242857142857,3.2414285714285715,6,4,3,Finance,Advanced,1.75,0.5714285714285714,0.42857142857142855,1
+U00570,12,64.80583333333333,3.39,11,8,4,Artificial Intelligence,Beginner,1.5,0.6666666666666666,0.3333333333333333,1
+U00571,2,0.0,4.324999999999999,2,2,0,Design,Beginner,1.0,1.0,0.0,0
+U00572,9,63.03111111111111,3.285555555555556,9,8,3,Cybersecurity,Beginner,1.125,0.8888888888888888,0.3333333333333333,1
+U00573,7,89.81142857142856,3.2985714285714285,7,6,2,Machine Learning,Intermediate,1.1666666666666667,0.8571428571428571,0.2857142857142857,1
+U00574,12,64.96749999999999,2.6233333333333335,11,8,7,Artificial Intelligence,Advanced,1.5,0.6666666666666666,0.5833333333333334,1
+U00575,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00576,8,53.4525,3.3,7,6,5,Digital Marketing,Advanced,1.3333333333333333,0.75,0.625,1
+U00577,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00578,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U00580,2,0.0,3.17,2,2,0,Finance,Beginner,1.0,1.0,0.0,0
+U00581,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00582,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00583,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U00584,9,169.0288888888889,3.072222222222222,8,6,2,Cybersecurity,Intermediate,1.5,0.6666666666666666,0.2222222222222222,1
+U00585,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U00586,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00587,2,173.355,2.54,2,2,1,Programming,Advanced,1.0,1.0,0.5,0
+U00588,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00589,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00591,2,0.0,2.87,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00592,12,80.265,3.546666666666667,12,7,2,Artificial Intelligence,Beginner,1.7142857142857142,0.5833333333333334,0.16666666666666666,1
+U00593,2,44.795,2.3449999999999998,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U00595,11,66.25,2.57,11,8,4,Business,Beginner,1.375,0.7272727272727273,0.36363636363636365,1
+U00596,2,88.67,3.605,2,2,1,Digital Marketing,Advanced,1.0,1.0,0.5,0
+U00597,1,248.1,1.2,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00599,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U00602,2,0.0,3.4350000000000005,2,2,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00603,2,0.39,3.995,2,2,1,Finance,Advanced,1.0,1.0,0.5,0
+U00604,10,66.244,3.064,10,7,4,Artificial Intelligence,Advanced,1.4285714285714286,0.7,0.4,1
+U00605,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U00606,2,0.0,3.255,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U00607,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00608,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U00609,2,0.0,2.675,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U00610,1,0.0,4.79,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U00611,2,207.755,3.065,2,2,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U00612,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00613,2,245.45,2.915,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00614,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00616,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00617,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00618,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00619,8,79.58125000000001,3.5787500000000003,8,6,2,Cybersecurity,Intermediate,1.3333333333333333,0.75,0.25,1
+U00620,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U00622,9,19.704444444444444,3.921111111111111,9,7,4,Design,Advanced,1.2857142857142858,0.7777777777777778,0.4444444444444444,1
+U00623,2,59.52,3.705,2,2,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U00624,2,0.0,3.915,2,2,0,Design,Beginner,1.0,1.0,0.0,0
+U00625,2,0.0,3.35,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U00626,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U00627,4,121.98,1.945,4,3,1,Machine Learning,Beginner,1.3333333333333333,0.75,0.25,1
+U00628,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00629,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00630,2,148.19,3.3200000000000003,2,2,1,Digital Marketing,Advanced,1.0,1.0,0.5,0
+U00631,2,0.0,4.19,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U00632,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00633,11,101.83000000000001,2.787272727272727,11,8,6,Business,Advanced,1.375,0.7272727272727273,0.5454545454545454,1
+U00634,3,92.12333333333333,3.44,3,2,3,Design,Advanced,1.5,0.6666666666666666,1.0,1
+U00635,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U00636,12,114.6425,3.215,12,10,4,Data Science,Beginner,1.2,0.8333333333333334,0.3333333333333333,1
+U00637,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00638,2,28.66,3.705,2,1,2,Web Development,Advanced,2.0,0.5,1.0,1
+U00639,12,79.75,3.0683333333333334,12,8,5,Cybersecurity,Advanced,1.5,0.6666666666666666,0.4166666666666667,1
+U00640,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00642,2,0.0,2.66,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U00644,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00645,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00646,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00647,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00648,2,236.14,4.7,2,2,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00650,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U00651,2,59.52,3.3,2,2,0,Finance,Beginner,1.0,1.0,0.0,0
+U00652,2,197.13,2.335,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U00653,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U00654,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U00655,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U00656,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U00657,1,89.59,2.68,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U00659,2,0.0,4.41,2,2,0,Finance,Beginner,1.0,1.0,0.0,0
+U00660,2,288.755,3.16,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U00661,3,70.79666666666667,2.8666666666666667,3,3,1,Data Science,Intermediate,1.0,1.0,0.3333333333333333,0
+U00663,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U00664,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U00665,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00666,8,106.505,2.87125,8,7,4,Project Management,Advanced,1.1428571428571428,0.875,0.5,1
+U00667,2,106.195,3.065,2,2,2,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U00668,2,0.0,4.32,2,2,1,Marketing,Advanced,1.0,1.0,0.5,0
+U00669,1,248.1,1.2,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00670,2,0.0,4.52,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U00671,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00673,2,190.25,3.07,2,2,1,Project Management,Advanced,1.0,1.0,0.5,0
+U00674,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00675,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U00676,2,0.0,3.1550000000000002,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U00677,1,415.51,3.11,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U00678,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U00679,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00681,2,0.0,3.3,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U00683,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00684,3,0.0,3.0666666666666664,3,2,2,Design,Advanced,1.5,0.6666666666666666,0.6666666666666666,1
+U00685,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00687,9,96.80222222222223,2.466666666666667,9,8,2,Web Development,Beginner,1.125,0.8888888888888888,0.2222222222222222,1
+U00688,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00689,2,0.0,3.67,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U00690,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U00693,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00695,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00696,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00697,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00698,2,18.945,3.045,2,2,2,Marketing,Advanced,1.0,1.0,1.0,0
+U00699,2,0.0,3.2649999999999997,2,2,1,Machine Learning,Advanced,1.0,1.0,0.5,0
+U00700,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U00701,10,109.306,2.763,9,9,4,Cybersecurity,Advanced,1.1111111111111112,0.9,0.4,1
+U00702,2,0.0,2.1,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U00703,3,156.45666666666668,2.6533333333333333,3,3,1,Artificial Intelligence,Advanced,1.0,1.0,0.3333333333333333,0
+U00704,11,130.78636363636363,3.495454545454545,11,8,3,Project Management,Beginner,1.375,0.7272727272727273,0.2727272727272727,1
+U00705,1,0.0,4.79,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U00706,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00707,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U00708,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U00709,12,86.91000000000001,3.783333333333333,12,9,4,Digital Marketing,Advanced,1.3333333333333333,0.75,0.3333333333333333,1
+U00710,1,248.1,1.2,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00711,2,163.995,2.415,2,2,0,Project Management,Beginner,1.0,1.0,0.0,0
+U00712,2,0.0,3.05,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U00713,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00714,2,0.0,4.155,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00715,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00716,3,59.11333333333334,3.15,3,3,1,Cybersecurity,Advanced,1.0,1.0,0.3333333333333333,0
+U00717,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00718,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00719,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U00721,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00722,3,92.12333333333333,1.95,3,3,2,Business,Advanced,1.0,1.0,0.6666666666666666,0
+U00723,11,110.33272727272728,3.299090909090909,11,8,3,Project Management,Beginner,1.375,0.7272727272727273,0.2727272727272727,1
+U00724,13,105.83153846153846,3.660769230769231,13,9,4,Business,Intermediate,1.4444444444444444,0.6923076923076923,0.3076923076923077,1
+U00725,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U00726,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00727,2,194.865,3.52,2,1,2,Digital Marketing,Advanced,2.0,0.5,1.0,1
+U00729,2,0.0,3.835,2,2,1,Marketing,Advanced,1.0,1.0,0.5,0
+U00730,2,243.96,3.31,2,2,2,Business,Advanced,1.0,1.0,1.0,0
+U00731,2,142.525,2.6399999999999997,2,2,0,Business,Beginner,1.0,1.0,0.0,0
+U00732,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00733,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00734,3,99.85666666666667,2.7099999999999995,3,3,2,Cybersecurity,Advanced,1.0,1.0,0.6666666666666666,0
+U00735,2,106.195,2.575,2,2,2,Business,Advanced,1.0,1.0,1.0,0
+U00736,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U00737,2,103.635,2.625,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U00738,3,83.42666666666666,3.1300000000000003,3,3,2,Cybersecurity,Advanced,1.0,1.0,0.6666666666666666,0
+U00739,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00740,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U00741,3,114.20333333333333,4.566666666666666,2,3,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00742,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U00743,3,12.63,1.82,3,2,1,Programming,Beginner,1.5,0.6666666666666666,0.3333333333333333,1
+U00745,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00746,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00748,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00750,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00751,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00752,12,104.26166666666666,2.8249999999999997,12,8,5,Design,Advanced,1.5,0.6666666666666666,0.4166666666666667,1
+U00753,2,0.0,3.495,2,2,0,Marketing,Beginner,1.0,1.0,0.0,0
+U00755,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00756,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00757,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U00758,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00759,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00760,8,107.67999999999999,3.53375,8,7,0,Programming,Beginner,1.1428571428571428,0.875,0.0,1
+U00762,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U00763,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00764,2,0.0,2.495,2,1,2,Marketing,Advanced,2.0,0.5,1.0,1
+U00765,8,107.50125,3.055,8,6,1,Data Science,Intermediate,1.3333333333333333,0.75,0.125,1
+U00766,3,0.0,4.333333333333333,3,2,1,Marketing,Intermediate,1.5,0.6666666666666666,0.3333333333333333,1
+U00767,11,139.0472727272727,3.0127272727272727,11,7,4,Programming,Intermediate,1.5714285714285714,0.6363636363636364,0.36363636363636365,1
+U00768,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00770,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U00771,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U00772,10,34.261,3.525,10,9,3,Cybersecurity,Intermediate,1.1111111111111112,0.9,0.3,1
+U00773,1,119.04,2.75,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00774,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U00775,10,114.33,3.649,10,7,1,Digital Marketing,Intermediate,1.4285714285714286,0.7,0.1,1
+U00776,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00777,3,333.29333333333335,3.5100000000000002,3,3,2,Business,Advanced,1.0,1.0,0.6666666666666666,0
+U00778,2,0.0,2.355,2,2,1,Machine Learning,Advanced,1.0,1.0,0.5,0
+U00779,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U00781,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00782,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00783,2,28.66,3.88,2,2,1,Data Science,Advanced,1.0,1.0,0.5,0
+U00784,2,149.785,4.21,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00785,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U00786,10,113.638,3.0119999999999996,10,7,6,Design,Advanced,1.4285714285714286,0.7,0.6,1
+U00787,8,63.771249999999995,2.9250000000000003,8,6,2,Programming,Beginner,1.3333333333333333,0.75,0.25,1
+U00788,2,0.0,1.935,2,2,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00789,2,18.945,2.475,2,2,1,Data Science,Advanced,1.0,1.0,0.5,0
+U00790,2,173.74499999999998,2.56,2,2,2,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00791,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00792,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U00793,4,53.0975,3.45,4,3,2,Digital Marketing,Advanced,1.3333333333333333,0.75,0.5,1
+U00794,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00795,2,142.525,2.08,2,2,0,Business,Beginner,1.0,1.0,0.0,0
+U00796,2,106.195,2.215,2,2,1,Digital Marketing,Advanced,1.0,1.0,0.5,0
+U00797,3,0.0,3.4499999999999997,3,3,1,Design,Intermediate,1.0,1.0,0.3333333333333333,0
+U00798,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00799,2,0.0,2.925,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00800,2,207.755,3.92,2,2,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U00801,2,207.755,3.92,2,2,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U00802,2,59.52,2.95,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U00803,2,138.185,2.87,2,2,1,Data Science,Advanced,1.0,1.0,0.5,0
+U00804,2,44.795,1.98,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00806,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00807,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U00808,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00809,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00811,2,243.96,2.92,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U00812,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U00813,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00814,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U00815,2,207.755,3.92,2,2,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U00816,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00817,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U00818,1,0.0,4.79,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U00819,12,95.28416666666668,2.9941666666666666,12,9,4,Digital Marketing,Advanced,1.3333333333333333,0.75,0.3333333333333333,1
+U00820,3,162.64000000000001,3.126666666666667,3,3,1,Business,Advanced,1.0,1.0,0.3333333333333333,0
+U00821,9,93.33,3.0233333333333334,9,7,3,Artificial Intelligence,Beginner,1.2857142857142858,0.7777777777777778,0.3333333333333333,1
+U00822,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U00823,1,212.39,3.15,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U00825,2,243.96,4.045,2,2,2,Business,Advanced,1.0,1.0,1.0,0
+U00826,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U00827,2,0.0,4.41,2,2,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00828,2,88.67,4.305,2,2,1,Digital Marketing,Advanced,1.0,1.0,0.5,0
+U00829,13,70.98461538461538,3.0953846153846154,11,7,3,Cybersecurity,Beginner,1.8571428571428572,0.5384615384615384,0.23076923076923078,1
+U00830,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U00831,2,0.0,3.16,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U00832,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00833,2,0.0,2.005,2,2,1,Machine Learning,Advanced,1.0,1.0,0.5,0
+U00834,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U00835,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00836,8,47.73125,2.5,7,6,0,Digital Marketing,Beginner,1.3333333333333333,0.75,0.0,1
+U00837,4,71.2625,2.5175,4,3,1,Programming,Beginner,1.3333333333333333,0.75,0.25,1
+U00838,7,146.74142857142857,3.117142857142857,7,4,3,Artificial Intelligence,Advanced,1.75,0.5714285714285714,0.42857142857142855,1
+U00839,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U00840,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00841,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00842,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00843,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00844,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U00845,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U00846,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00848,3,0.0,4.006666666666667,3,3,1,Artificial Intelligence,Advanced,1.0,1.0,0.3333333333333333,0
+U00849,2,124.05,2.42,2,1,0,Artificial Intelligence,Beginner,2.0,0.5,0.0,1
+U00850,11,81.63181818181819,2.902727272727273,11,9,7,Marketing,Advanced,1.2222222222222223,0.8181818181818182,0.6363636363636364,1
+U00851,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U00852,9,120.91555555555556,3.26,9,7,4,Business,Advanced,1.2857142857142858,0.7777777777777778,0.4444444444444444,1
+U00853,2,0.0,2.92,2,2,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U00855,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00856,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00857,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U00858,12,33.03916666666667,3.1933333333333334,12,7,4,Machine Learning,Advanced,1.7142857142857142,0.5833333333333334,0.3333333333333333,1
+U00859,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00860,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00862,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00863,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00864,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00865,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U00866,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U00868,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00869,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U00870,8,120.7675,3.48375,8,6,3,Digital Marketing,Advanced,1.3333333333333333,0.75,0.375,1
+U00871,2,0.0,2.0549999999999997,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U00873,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00874,11,197.79454545454544,3.1645454545454546,11,9,5,Business,Advanced,1.2222222222222223,0.8181818181818182,0.45454545454545453,1
+U00875,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00876,11,139.78272727272727,3.5745454545454547,11,8,4,Artificial Intelligence,Intermediate,1.375,0.7272727272727273,0.36363636363636365,1
+U00877,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00878,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U00879,3,129.72,3.5100000000000002,3,3,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U00880,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U00881,12,124.78166666666668,2.9933333333333336,12,10,2,Cybersecurity,Intermediate,1.2,0.8333333333333334,0.16666666666666666,1
+U00882,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00883,2,0.0,3.375,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U00884,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00885,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U00886,2,0.0,1.505,2,2,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U00888,3,163.89333333333332,3.4166666666666665,3,2,2,Machine Learning,Advanced,1.5,0.6666666666666666,0.6666666666666666,1
+U00889,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00890,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00891,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00892,4,0.0,4.0375,4,4,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00893,9,86.70555555555556,2.611111111111111,9,6,5,Business,Advanced,1.5,0.6666666666666666,0.5555555555555556,1
+U00894,3,170.64666666666668,2.86,3,3,1,Cybersecurity,Intermediate,1.0,1.0,0.3333333333333333,0
+U00895,4,137.055,4.0225,4,3,3,Marketing,Advanced,1.3333333333333333,0.75,0.75,1
+U00896,3,39.48666666666667,3.8000000000000003,3,3,2,Cybersecurity,Advanced,1.0,1.0,0.6666666666666666,0
+U00898,7,70.24,2.967142857142857,7,6,2,Machine Learning,Beginner,1.1666666666666667,0.8571428571428571,0.2857142857142857,1
+U00900,2,59.52,3.34,2,2,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00901,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00902,2,124.05,1.7000000000000002,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00903,10,123.872,2.8280000000000003,10,8,5,Business,Advanced,1.25,0.8,0.5,1
+U00904,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00905,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U00906,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00907,12,170.68166666666664,3.2266666666666666,11,8,3,Business,Beginner,1.5,0.6666666666666666,0.25,1
+U00908,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00909,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00910,2,124.05,1.7000000000000002,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00911,5,144.05599999999998,3.3160000000000003,5,5,1,Business,Beginner,1.0,1.0,0.2,0
+U00914,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U00915,13,103.35461538461537,3.1823076923076923,12,8,2,Artificial Intelligence,Beginner,1.625,0.6153846153846154,0.15384615384615385,1
+U00916,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00917,12,82.82416666666667,3.1950000000000003,11,10,7,Machine Learning,Advanced,1.2,0.8333333333333334,0.5833333333333334,1
+U00918,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00919,9,98.02000000000001,2.7022222222222223,9,7,3,Programming,Intermediate,1.2857142857142858,0.7777777777777778,0.3333333333333333,1
+U00920,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00921,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00922,2,0.0,1.4,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U00923,2,255.97,1.96,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U00924,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U00925,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00926,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U00927,2,0.0,3.065,2,2,2,Business,Advanced,1.0,1.0,1.0,0
+U00928,10,70.787,2.571,10,9,4,Finance,Advanced,1.1111111111111112,0.9,0.4,1
+U00929,2,0.39,3.745,2,2,1,Data Science,Advanced,1.0,1.0,0.5,0
+U00930,2,207.755,3.6100000000000003,2,2,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U00931,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U00932,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U00933,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U00934,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U00935,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00938,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U00939,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U00940,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U00941,2,142.525,1.935,2,2,0,Business,Beginner,1.0,1.0,0.0,0
+U00942,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U00943,2,0.0,2.195,2,2,2,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U00944,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U00945,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U00946,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U00947,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00948,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U00949,2,0.0,2.3899999999999997,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00951,2,171.305,4.75,2,2,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U00952,2,0.0,3.5,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U00953,3,29.863333333333333,2.646666666666667,3,3,1,Artificial Intelligence,Intermediate,1.0,1.0,0.3333333333333333,0
+U00954,2,0.0,3.36,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U00955,2,0.0,2.8449999999999998,2,1,1,Finance,Advanced,2.0,0.5,0.5,1
+U00956,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U00957,3,70.79666666666667,2.6733333333333333,3,2,2,Web Development,Advanced,1.5,0.6666666666666666,0.6666666666666666,1
+U00958,2,0.0,4.550000000000001,2,1,0,Digital Marketing,Beginner,2.0,0.5,0.0,1
+U00959,10,144.405,2.8840000000000003,9,7,5,Cybersecurity,Advanced,1.4285714285714286,0.7,0.5,1
+U00961,12,40.46666666666667,3.235,11,9,5,Artificial Intelligence,Advanced,1.3333333333333333,0.75,0.4166666666666667,1
+U00962,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00963,2,0.0,2.9699999999999998,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U00965,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U00966,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U00967,9,30.70777777777778,3.192222222222222,9,7,2,Design,Intermediate,1.2857142857142858,0.7777777777777778,0.2222222222222222,1
+U00968,2,0.0,2.525,2,2,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U00969,1,248.1,1.2,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00970,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U00971,3,163.63333333333333,4.12,3,3,1,Artificial Intelligence,Advanced,1.0,1.0,0.3333333333333333,0
+U00972,4,147.82999999999998,3.6125,4,4,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U00974,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U00975,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U00976,9,152.56,3.1766666666666667,9,7,4,Business,Advanced,1.2857142857142858,0.7777777777777778,0.4444444444444444,1
+U00977,1,0.0,2.98,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U00978,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U00979,2,0.0,3.96,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U00980,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U00981,12,119.7675,2.7133333333333334,12,9,6,Artificial Intelligence,Advanced,1.3333333333333333,0.75,0.5,1
+U00982,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U00983,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U00984,1,415.51,3.11,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U00985,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U00986,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U00988,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U00989,7,89.6657142857143,2.9771428571428573,7,6,4,Business,Advanced,1.1666666666666667,0.8571428571428571,0.5714285714285714,1
+U00990,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U00991,1,89.59,2.68,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U00992,4,238.0775,2.8225,4,4,3,Business,Advanced,1.0,1.0,0.75,0
+U00994,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U00995,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U00996,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U00997,12,38.37416666666667,2.874166666666667,11,7,6,Machine Learning,Advanced,1.7142857142857142,0.5833333333333334,0.5,1
+U00998,2,163.995,2.555,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U00999,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U01000,9,108.2311111111111,3.5900000000000003,8,5,4,Programming,Advanced,1.8,0.5555555555555556,0.4444444444444444,1
+U01001,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U01002,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01003,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01004,1,415.51,3.11,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01006,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U01007,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U01008,2,0.0,3.24,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01009,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01010,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01011,1,248.1,1.2,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01012,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U01013,3,99.85666666666667,2.8033333333333332,3,3,2,Business,Advanced,1.0,1.0,0.6666666666666666,0
+U01014,2,0.0,4.045,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U01015,11,95.01363636363637,3.208181818181818,11,7,3,Data Science,Intermediate,1.5714285714285714,0.6363636363636364,0.2727272727272727,1
+U01016,2,28.66,3.165,2,2,2,Finance,Advanced,1.0,1.0,1.0,0
+U01017,2,305.53499999999997,2.325,2,1,0,Business,Beginner,2.0,0.5,0.0,1
+U01020,9,102.33888888888889,2.855555555555556,8,8,3,Web Development,Intermediate,1.125,0.8888888888888888,0.3333333333333333,1
+U01021,2,0.0,3.355,2,2,0,Design,Beginner,1.0,1.0,0.0,0
+U01022,9,52.15222222222222,3.236666666666667,9,8,1,Web Development,Beginner,1.125,0.8888888888888888,0.1111111111111111,1
+U01023,2,0.0,4.22,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U01024,2,243.96,4.15,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U01025,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01027,2,0.0,2.3,2,2,0,Programming,Beginner,1.0,1.0,0.0,0
+U01028,2,163.995,2.195,2,2,0,Programming,Beginner,1.0,1.0,0.0,0
+U01029,1,119.04,2.75,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U01030,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U01031,11,139.9436363636364,3.097272727272727,11,8,3,Cybersecurity,Beginner,1.375,0.7272727272727273,0.2727272727272727,1
+U01032,12,106.53249999999998,3.35,12,9,6,Marketing,Advanced,1.3333333333333333,0.75,0.5,1
+U01033,8,137.71875,3.3525,8,6,4,Data Science,Advanced,1.3333333333333333,0.75,0.5,1
+U01034,9,16.563333333333333,3.2044444444444444,8,5,3,Finance,Advanced,1.8,0.5555555555555556,0.3333333333333333,1
+U01035,3,257.6566666666667,2.47,3,2,2,Business,Advanced,1.5,0.6666666666666666,0.6666666666666666,1
+U01036,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U01037,1,415.51,3.11,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01038,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U01041,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01042,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U01043,2,28.66,2.935,2,2,1,Machine Learning,Advanced,1.0,1.0,0.5,0
+U01044,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01045,2,0.0,3.24,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01046,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U01048,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01049,2,0.0,3.335,2,1,0,Data Science,Beginner,2.0,0.5,0.0,1
+U01051,2,0.0,3.23,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U01052,2,0.0,4.62,2,2,0,Design,Beginner,1.0,1.0,0.0,0
+U01053,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01054,2,0.0,2.21,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U01055,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U01056,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01057,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U01058,2,303.325,2.25,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U01060,1,119.04,2.75,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U01061,2,171.305,4.76,2,1,0,Project Management,Beginner,2.0,0.5,0.0,1
+U01062,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01063,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01064,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U01065,3,109.33,2.1633333333333336,3,3,2,Business,Advanced,1.0,1.0,0.6666666666666666,0
+U01066,7,138.5957142857143,2.755714285714286,7,6,2,Project Management,Beginner,1.1666666666666667,0.8571428571428571,0.2857142857142857,1
+U01067,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01068,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01069,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U01070,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U01071,1,212.39,3.15,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U01072,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U01073,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01074,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U01075,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01076,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01077,2,245.45,3.3449999999999998,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01078,2,0.0,2.795,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U01079,11,0.0,3.0990909090909096,10,6,3,Machine Learning,Beginner,1.8333333333333333,0.5454545454545454,0.2727272727272727,1
+U01080,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U01081,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U01082,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U01083,10,139.03799999999998,3.367,10,8,5,Data Science,Advanced,1.25,0.8,0.5,1
+U01084,10,165.248,3.5149999999999997,10,7,4,Artificial Intelligence,Beginner,1.4285714285714286,0.7,0.4,1
+U01085,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U01086,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U01088,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01089,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01090,2,0.0,3.1950000000000003,2,2,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U01091,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U01092,11,192.69636363636363,3.247272727272727,11,8,3,Artificial Intelligence,Beginner,1.375,0.7272727272727273,0.2727272727272727,1
+U01093,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01094,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U01095,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U01096,11,32.200909090909086,2.7645454545454546,11,7,4,Finance,Advanced,1.5714285714285714,0.6363636363636364,0.36363636363636365,1
+U01097,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01098,2,441.09000000000003,2.495,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U01100,2,0.0,2.72,2,2,1,Finance,Advanced,1.0,1.0,0.5,0
+U01101,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U01102,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U01103,4,98.565,2.9050000000000002,4,4,3,Business,Advanced,1.0,1.0,0.75,0
+U01104,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01105,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U01106,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U01108,2,138.185,1.925,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U01110,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01111,1,0.0,1.13,1,1,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U01113,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01114,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01115,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U01117,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U01119,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U01120,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U01121,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U01122,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01123,10,105.202,2.516,10,9,3,Design,Beginner,1.1111111111111112,0.9,0.3,1
+U01124,3,114.20333333333333,3.01,3,3,2,Design,Advanced,1.0,1.0,0.6666666666666666,0
+U01125,2,0.0,3.9400000000000004,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U01127,3,39.68,3.9766666666666666,3,3,1,Design,Intermediate,1.0,1.0,0.3333333333333333,0
+U01128,2,0.0,4.39,1,2,0,Finance,Beginner,1.0,1.0,0.0,0
+U01129,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U01130,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U01131,3,0.26,2.5366666666666666,3,3,2,Design,Advanced,1.0,1.0,0.6666666666666666,0
+U01132,4,106.36,2.615,4,3,1,Artificial Intelligence,Beginner,1.3333333333333333,0.75,0.25,1
+U01134,3,0.0,3.0833333333333335,2,3,1,Cybersecurity,Advanced,1.0,1.0,0.3333333333333333,0
+U01135,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01136,1,212.39,3.15,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U01138,1,89.59,2.68,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01139,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01140,1,119.04,2.75,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U01141,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01142,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01143,11,81.86454545454545,3.0090909090909093,11,9,2,Artificial Intelligence,Intermediate,1.2222222222222223,0.8181818181818182,0.18181818181818182,1
+U01144,2,173.355,2.415,2,2,1,Data Science,Advanced,1.0,1.0,0.5,0
+U01145,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01146,10,0.078,3.44,10,9,4,Machine Learning,Advanced,1.1111111111111112,0.9,0.4,1
+U01147,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U01148,2,0.0,3.3,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U01149,2,245.45,4.640000000000001,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01150,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U01151,11,98.65090909090908,2.598181818181818,11,7,4,Business,Beginner,1.5714285714285714,0.6363636363636364,0.36363636363636365,1
+U01153,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U01154,2,0.0,3.125,2,2,1,Digital Marketing,Advanced,1.0,1.0,0.5,0
+U01155,4,53.0975,2.525,4,4,2,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U01156,2,0.0,3.34,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U01157,3,0.0,3.2600000000000002,3,3,1,Data Science,Intermediate,1.0,1.0,0.3333333333333333,0
+U01158,11,110.35727272727271,3.38,11,9,2,Cybersecurity,Beginner,1.2222222222222223,0.8181818181818182,0.18181818181818182,1
+U01159,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U01160,4,66.5625,2.885,4,4,2,Digital Marketing,Advanced,1.0,1.0,0.5,0
+U01161,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U01162,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01163,9,68.11555555555555,2.822222222222222,9,4,4,Design,Advanced,2.25,0.4444444444444444,0.4444444444444444,1
+U01164,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01165,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01166,2,142.525,2.315,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U01167,10,64.569,2.73,10,8,6,Web Development,Advanced,1.25,0.8,0.6,1
+U01168,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01170,11,226.44909090909093,3.1236363636363635,10,7,4,Artificial Intelligence,Advanced,1.5714285714285714,0.6363636363636364,0.36363636363636365,1
+U01172,3,100.66000000000001,3.516666666666666,3,3,1,Artificial Intelligence,Intermediate,1.0,1.0,0.3333333333333333,0
+U01173,3,115.57,2.6733333333333333,3,3,3,Business,Advanced,1.0,1.0,1.0,0
+U01174,1,89.59,2.68,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01175,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01176,2,0.0,4.16,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01177,4,29.76,3.08,4,4,1,Data Science,Intermediate,1.0,1.0,0.25,0
+U01178,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01179,1,248.1,1.2,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01180,7,99.28285714285714,3.021428571428572,7,6,3,Design,Advanced,1.1666666666666667,0.8571428571428571,0.42857142857142855,1
+U01181,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01182,3,127.77999999999999,3.19,3,3,1,Business,Advanced,1.0,1.0,0.3333333333333333,0
+U01183,2,0.0,2.455,2,2,1,Finance,Advanced,1.0,1.0,0.5,0
+U01184,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U01185,2,335.315,2.035,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U01186,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01187,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U01188,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U01189,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U01190,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U01193,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01194,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U01195,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01197,12,48.2575,3.155,12,8,5,Cybersecurity,Advanced,1.5,0.6666666666666666,0.4166666666666667,1
+U01198,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01199,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01200,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U01201,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U01202,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01203,11,103.4809090909091,3.2681818181818185,11,8,5,Business,Advanced,1.375,0.7272727272727273,0.45454545454545453,1
+U01204,3,0.0,1.8499999999999999,3,2,2,Machine Learning,Advanced,1.5,0.6666666666666666,0.6666666666666666,1
+U01205,2,165.035,2.86,2,2,2,Data Science,Advanced,1.0,1.0,1.0,0
+U01206,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01207,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U01208,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U01209,2,0.0,3.915,2,2,0,Design,Beginner,1.0,1.0,0.0,0
+U01210,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01211,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01213,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U01215,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01216,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01217,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U01218,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01221,10,91.853,2.8810000000000002,9,7,6,Business,Advanced,1.4285714285714286,0.7,0.6,1
+U01222,2,0.0,3.66,2,1,1,Cybersecurity,Advanced,2.0,0.5,0.5,1
+U01223,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U01224,11,151.1518181818182,2.8445454545454547,11,8,5,Artificial Intelligence,Advanced,1.375,0.7272727272727273,0.45454545454545453,1
+U01225,2,0.0,3.8499999999999996,2,2,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01226,2,138.185,2.0,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U01227,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U01228,4,108.0375,1.5775000000000001,4,3,2,Cybersecurity,Advanced,1.3333333333333333,0.75,0.5,1
+U01229,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01230,3,12.63,3.6566666666666667,3,3,1,Cybersecurity,Advanced,1.0,1.0,0.3333333333333333,0
+U01231,10,173.73499999999999,2.848,10,8,5,Digital Marketing,Advanced,1.25,0.8,0.5,1
+U01232,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01233,9,146.27222222222224,3.1244444444444444,9,8,1,Data Science,Beginner,1.125,0.8888888888888888,0.1111111111111111,1
+U01235,10,111.08899999999998,3.37,9,8,5,Digital Marketing,Advanced,1.25,0.8,0.5,1
+U01237,9,56.39666666666667,3.296666666666667,8,8,3,Digital Marketing,Beginner,1.125,0.8888888888888888,0.3333333333333333,1
+U01238,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01239,10,171.03900000000002,2.7939999999999996,10,7,4,Business,Beginner,1.4285714285714286,0.7,0.4,1
+U01241,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01242,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01243,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U01244,9,149.05555555555554,3.321111111111111,8,8,6,Design,Advanced,1.125,0.8888888888888888,0.6666666666666666,1
+U01245,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01246,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01247,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01248,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01249,12,169.2925,3.2916666666666665,12,8,2,Business,Beginner,1.5,0.6666666666666666,0.16666666666666666,1
+U01250,9,64.26111111111112,3.408888888888889,8,7,4,Artificial Intelligence,Advanced,1.2857142857142858,0.7777777777777778,0.4444444444444444,1
+U01251,1,0.0,2.98,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U01252,1,415.51,3.11,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01253,1,212.39,3.15,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U01254,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01255,2,0.39,3.52,2,2,2,Business,Advanced,1.0,1.0,1.0,0
+U01256,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U01257,1,0.0,4.79,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U01258,3,115.57,1.5966666666666667,3,3,1,Machine Learning,Advanced,1.0,1.0,0.3333333333333333,0
+U01260,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01261,11,95.98909090909092,2.8654545454545453,10,8,4,Digital Marketing,Advanced,1.375,0.7272727272727273,0.36363636363636365,1
+U01262,3,192.50333333333333,3.6833333333333336,3,3,1,Artificial Intelligence,Intermediate,1.0,1.0,0.3333333333333333,0
+U01263,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01265,2,0.0,2.525,2,2,2,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U01266,12,123.21833333333332,2.4933333333333336,12,8,6,Business,Advanced,1.5,0.6666666666666666,0.5,1
+U01267,12,131.78833333333333,2.6824999999999997,12,11,3,Cybersecurity,Beginner,1.0909090909090908,0.9166666666666666,0.25,1
+U01268,11,103.4890909090909,3.482727272727273,11,9,5,Digital Marketing,Advanced,1.2222222222222223,0.8181818181818182,0.45454545454545453,1
+U01269,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U01270,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U01271,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01272,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01273,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01274,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U01275,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U01276,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U01277,10,17.734,3.595,10,7,3,Finance,Intermediate,1.4285714285714286,0.7,0.3,1
+U01278,2,44.795,3.0,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01279,3,99.85666666666667,2.7866666666666666,3,3,2,Data Science,Advanced,1.0,1.0,0.6666666666666666,0
+U01280,12,76.1375,2.533333333333333,12,7,3,Machine Learning,Beginner,1.7142857142857142,0.5833333333333334,0.25,1
+U01281,10,41.561,3.12,10,9,3,Marketing,Intermediate,1.1111111111111112,0.9,0.3,1
+U01282,2,0.0,4.595,2,2,0,Design,Beginner,1.0,1.0,0.0,0
+U01284,11,176.98636363636362,2.882727272727273,11,10,5,Project Management,Advanced,1.1,0.9090909090909091,0.45454545454545453,1
+U01285,4,0.195,2.8875,4,2,2,Machine Learning,Advanced,2.0,0.5,0.5,1
+U01286,8,131.16750000000002,3.1625,8,6,4,Business,Advanced,1.3333333333333333,0.75,0.5,1
+U01287,7,111.39,2.9899999999999998,7,7,2,Business,Intermediate,1.0,1.0,0.2857142857142857,0
+U01288,2,88.67,3.91,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U01289,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01290,11,46.07636363636364,3.0254545454545454,11,8,2,Cybersecurity,Intermediate,1.375,0.7272727272727273,0.18181818181818182,1
+U01291,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01292,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01293,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01294,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01295,3,131.80333333333334,3.3966666666666665,3,3,1,Design,Intermediate,1.0,1.0,0.3333333333333333,0
+U01296,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U01297,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01298,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01299,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U01300,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01302,2,0.0,3.885,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U01303,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01304,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01305,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U01306,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01307,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01308,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U01309,2,0.0,2.83,2,2,1,Data Science,Advanced,1.0,1.0,0.5,0
+U01310,2,0.0,3.3600000000000003,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U01311,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U01312,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01313,3,82.7,3.5500000000000003,3,3,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01314,2,149.785,3.9250000000000003,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01315,10,129.59,3.098,10,8,6,Programming,Advanced,1.25,0.8,0.6,1
+U01316,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01317,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U01318,11,118.11454545454545,3.2363636363636363,11,8,4,Cybersecurity,Intermediate,1.375,0.7272727272727273,0.36363636363636365,1
+U01319,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U01320,2,142.525,2.17,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U01321,9,58.54666666666666,3.06,9,7,5,Design,Advanced,1.2857142857142858,0.7777777777777778,0.5555555555555556,1
+U01322,10,76.06400000000001,3.536,10,6,4,Data Science,Advanced,1.6666666666666667,0.6,0.4,1
+U01323,2,0.0,3.6500000000000004,2,2,0,Programming,Beginner,1.0,1.0,0.0,0
+U01324,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U01325,2,88.67,3.25,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U01326,2,0.39,4.275,2,2,1,Digital Marketing,Advanced,1.0,1.0,0.5,0
+U01327,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01330,2,0.0,2.8200000000000003,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U01331,11,113.65181818181819,2.74,11,8,5,Data Science,Advanced,1.375,0.7272727272727273,0.45454545454545453,1
+U01332,7,154.42285714285714,2.4842857142857144,7,5,3,Data Science,Advanced,1.4,0.7142857142857143,0.42857142857142855,1
+U01333,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01334,8,49.2825,2.9475,8,6,2,Cybersecurity,Beginner,1.3333333333333333,0.75,0.25,1
+U01335,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U01336,7,64.77142857142857,3.1,7,6,3,Machine Learning,Advanced,1.1666666666666667,0.8571428571428571,0.42857142857142855,1
+U01337,12,60.096666666666664,3.176666666666667,12,9,6,Machine Learning,Advanced,1.3333333333333333,0.75,0.5,1
+U01338,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U01339,2,207.755,2.77,2,2,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01340,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01341,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U01342,2,0.0,3.5,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U01343,9,101.79777777777778,3.216666666666667,9,8,3,Programming,Advanced,1.125,0.8888888888888888,0.3333333333333333,1
+U01344,11,61.845454545454544,2.5827272727272725,11,7,4,Design,Advanced,1.5714285714285714,0.6363636363636364,0.36363636363636365,1
+U01345,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U01346,12,81.27833333333332,3.126666666666667,12,9,5,Cybersecurity,Advanced,1.3333333333333333,0.75,0.4166666666666667,1
+U01347,12,68.365,3.375833333333333,12,9,4,Artificial Intelligence,Beginner,1.3333333333333333,0.75,0.3333333333333333,1
+U01348,2,0.0,3.21,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U01350,11,98.92272727272729,3.102727272727273,11,7,3,Artificial Intelligence,Beginner,1.5714285714285714,0.6363636363636364,0.2727272727272727,1
+U01351,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01352,11,114.75090909090909,3.811818181818182,11,8,3,Marketing,Intermediate,1.375,0.7272727272727273,0.2727272727272727,1
+U01353,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U01355,11,131.79454545454544,3.6154545454545457,11,8,8,Business,Advanced,1.375,0.7272727272727273,0.7272727272727273,1
+U01357,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01358,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01360,1,119.04,2.75,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U01361,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U01362,2,0.0,3.31,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U01363,2,0.0,3.29,2,2,1,Data Science,Advanced,1.0,1.0,0.5,0
+U01364,7,159.40285714285713,3.0928571428571425,7,5,3,Cybersecurity,Advanced,1.4,0.7142857142857143,0.42857142857142855,1
+U01365,11,73.39,2.899090909090909,11,9,1,Finance,Beginner,1.2222222222222223,0.8181818181818182,0.09090909090909091,1
+U01366,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U01367,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U01368,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U01369,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01370,3,92.12333333333333,2.2433333333333336,3,3,2,Design,Advanced,1.0,1.0,0.6666666666666666,0
+U01372,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U01373,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01374,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01375,9,137.13444444444445,3.3644444444444446,9,6,4,Data Science,Advanced,1.5,0.6666666666666666,0.4444444444444444,1
+U01376,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U01377,2,207.755,3.13,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U01378,2,236.14,4.625,2,2,0,Design,Beginner,1.0,1.0,0.0,0
+U01382,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U01383,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01384,3,157.42666666666665,3.4433333333333334,3,3,2,Design,Advanced,1.0,1.0,0.6666666666666666,0
+U01386,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01387,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01388,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01389,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01390,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01391,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01392,2,124.05,2.995,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U01393,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01394,9,38.06777777777778,3.4744444444444444,9,6,2,Data Science,Intermediate,1.5,0.6666666666666666,0.2222222222222222,1
+U01395,10,109.994,2.914,10,7,2,Design,Beginner,1.4285714285714286,0.7,0.2,1
+U01396,3,131.42,2.813333333333333,3,3,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01397,8,98.98625,3.23875,8,7,1,Data Science,Beginner,1.1428571428571428,0.875,0.125,1
+U01398,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01399,14,117.7807142857143,3.235,14,7,5,Artificial Intelligence,Beginner,2.0,0.5,0.35714285714285715,1
+U01402,3,19.106666666666666,4.37,3,3,1,Artificial Intelligence,Advanced,1.0,1.0,0.3333333333333333,0
+U01403,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01404,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01405,11,62.51818181818182,3.0236363636363635,11,8,5,Data Science,Advanced,1.375,0.7272727272727273,0.45454545454545453,1
+U01406,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01407,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U01408,2,0.0,3.0999999999999996,2,2,0,Programming,Beginner,1.0,1.0,0.0,0
+U01409,4,147.82999999999998,3.025,4,3,1,Finance,Intermediate,1.3333333333333333,0.75,0.25,1
+U01410,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01411,10,94.91900000000001,3.594,9,6,4,Design,Advanced,1.6666666666666667,0.6,0.4,1
+U01412,3,19.366666666666667,4.243333333333333,3,3,2,Finance,Advanced,1.0,1.0,0.6666666666666666,0
+U01413,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U01414,13,61.98769230769231,3.2223076923076923,13,10,6,Data Science,Advanced,1.3,0.7692307692307693,0.46153846153846156,1
+U01415,3,362.0466666666666,2.393333333333333,3,3,1,Artificial Intelligence,Intermediate,1.0,1.0,0.3333333333333333,0
+U01416,2,163.01,3.8150000000000004,2,2,0,Business,Beginner,1.0,1.0,0.0,0
+U01417,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U01418,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01419,2,163.995,1.395,2,2,0,Programming,Beginner,1.0,1.0,0.0,0
+U01420,3,113.23,2.7733333333333334,3,3,1,Business,Beginner,1.0,1.0,0.3333333333333333,0
+U01421,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U01422,2,245.45,4.324999999999999,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01423,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01424,1,415.51,3.11,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01425,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U01427,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01429,10,82.917,3.747,10,8,3,Data Science,Beginner,1.25,0.8,0.3,1
+U01430,9,53.07666666666667,3.502222222222222,9,7,5,Cybersecurity,Advanced,1.2857142857142858,0.7777777777777778,0.5555555555555556,1
+U01431,2,0.0,4.0200000000000005,2,2,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01432,10,226.63400000000001,3.348,9,7,3,Artificial Intelligence,Intermediate,1.4285714285714286,0.7,0.3,1
+U01434,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01435,11,107.19,2.889090909090909,10,9,4,Artificial Intelligence,Intermediate,1.2222222222222223,0.8181818181818182,0.36363636363636365,1
+U01436,2,0.0,2.8,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U01437,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U01438,3,0.0,2.66,3,3,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01439,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U01440,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01441,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U01442,1,212.39,3.15,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U01443,2,0.0,3.125,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U01444,1,89.59,2.68,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01445,7,136.96142857142857,2.4385714285714286,7,6,2,Web Development,Beginner,1.1666666666666667,0.8571428571428571,0.2857142857142857,1
+U01447,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01448,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01449,2,0.0,3.99,2,2,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01450,9,91.91555555555556,3.692222222222222,9,7,3,Artificial Intelligence,Intermediate,1.2857142857142858,0.7777777777777778,0.3333333333333333,1
+U01451,10,49.089999999999996,3.35,10,7,2,Artificial Intelligence,Beginner,1.4285714285714286,0.7,0.2,1
+U01452,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U01453,2,0.0,3.1750000000000003,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U01454,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01455,12,78.13,3.0866666666666664,12,10,3,Artificial Intelligence,Intermediate,1.2,0.8333333333333334,0.25,1
+U01457,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01458,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01459,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01460,12,136.21833333333333,2.92,12,9,5,Cybersecurity,Advanced,1.3333333333333333,0.75,0.4166666666666667,1
+U01462,1,212.39,3.15,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U01463,13,93.78615384615385,3.256153846153846,13,7,1,Finance,Beginner,1.8571428571428572,0.5384615384615384,0.07692307692307693,1
+U01464,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U01465,2,197.13,3.04,2,2,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01466,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01467,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01468,2,149.785,3.06,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U01469,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U01470,2,207.755,3.52,2,2,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01471,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01472,8,86.4875,3.0675,8,6,3,Business,Advanced,1.3333333333333333,0.75,0.375,1
+U01473,13,146.88076923076923,2.689230769230769,13,9,5,Artificial Intelligence,Advanced,1.4444444444444444,0.6923076923076923,0.38461538461538464,1
+U01474,2,0.0,2.435,2,1,1,Web Development,Advanced,2.0,0.5,0.5,1
+U01475,12,74.39083333333333,2.890833333333333,12,8,6,Artificial Intelligence,Advanced,1.5,0.6666666666666666,0.5,1
+U01476,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U01478,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U01480,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01482,2,245.45,3.375,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01483,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U01484,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01485,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U01486,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U01487,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U01488,11,54.52363636363636,2.769090909090909,11,7,3,Data Science,Beginner,1.5714285714285714,0.6363636363636364,0.2727272727272727,1
+U01489,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01491,3,0.0,4.6066666666666665,3,2,0,Digital Marketing,Intermediate,1.5,0.6666666666666666,0.0,1
+U01492,4,209.40249999999997,3.645,4,4,1,Artificial Intelligence,Beginner,1.0,1.0,0.25,0
+U01493,1,415.51,3.11,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01494,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U01495,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U01496,9,148.48444444444442,3.4844444444444442,8,8,5,Machine Learning,Advanced,1.125,0.8888888888888888,0.5555555555555556,1
+U01497,8,104.70124999999999,3.1012500000000003,8,6,2,Digital Marketing,Beginner,1.3333333333333333,0.75,0.25,1
+U01498,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01499,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01500,11,91.11545454545454,3.016363636363636,11,7,5,Artificial Intelligence,Advanced,1.5714285714285714,0.6363636363636364,0.45454545454545453,1
+U01501,1,119.04,2.75,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U01503,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01504,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01505,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01506,10,38.461,3.156,10,7,6,Data Science,Advanced,1.4285714285714286,0.7,0.6,1
+U01507,3,117.81,2.736666666666667,3,3,1,Business,Beginner,1.0,1.0,0.3333333333333333,0
+U01508,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U01509,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01510,2,0.0,2.075,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01511,10,67.284,3.408,9,5,4,Design,Advanced,2.0,0.5,0.4,1
+U01512,8,156.90625,2.6275,8,6,5,Design,Advanced,1.3333333333333333,0.75,0.625,1
+U01513,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U01514,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01516,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01517,13,91.12846153846155,2.6623076923076923,13,10,6,Artificial Intelligence,Advanced,1.3,0.7692307692307693,0.46153846153846156,1
+U01518,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01519,2,0.0,2.8150000000000004,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U01520,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U01522,9,23.685555555555553,2.8800000000000003,9,6,5,Machine Learning,Advanced,1.5,0.6666666666666666,0.5555555555555556,1
+U01523,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U01524,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01525,2,173.74499999999998,2.56,2,2,2,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01526,10,143.71800000000002,3.4130000000000003,10,8,3,Marketing,Intermediate,1.25,0.8,0.3,1
+U01528,12,157.92083333333332,3.1758333333333333,11,9,3,Business,Beginner,1.3333333333333333,0.75,0.25,1
+U01529,2,0.0,3.375,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U01530,13,41.854615384615386,2.6515384615384616,13,8,8,Machine Learning,Advanced,1.625,0.6153846153846154,0.6153846153846154,1
+U01531,10,62.30799999999999,3.271,10,8,2,Marketing,Beginner,1.25,0.8,0.2,1
+U01532,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01533,2,28.66,4.625,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U01534,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U01535,4,236.075,3.1025,4,3,1,Artificial Intelligence,Intermediate,1.3333333333333333,0.75,0.25,1
+U01536,8,132.23375,2.98625,8,6,1,Artificial Intelligence,Intermediate,1.3333333333333333,0.75,0.125,1
+U01537,2,236.14,3.88,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01539,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U01541,3,215.42666666666665,2.2600000000000002,3,3,2,Data Science,Advanced,1.0,1.0,0.6666666666666666,0
+U01542,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U01543,13,131.14076923076922,3.2653846153846158,13,9,2,Business,Intermediate,1.4444444444444444,0.6923076923076923,0.15384615384615385,1
+U01544,1,119.04,2.75,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U01546,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01547,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01548,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01549,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01550,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U01551,1,0.0,2.98,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U01552,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01553,12,52.583333333333336,2.9625,12,9,3,Data Science,Beginner,1.3333333333333333,0.75,0.25,1
+U01554,4,0.0,3.46,4,4,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U01555,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01556,2,0.0,4.445,2,2,1,Finance,Advanced,1.0,1.0,0.5,0
+U01559,1,89.59,2.68,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01561,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01562,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01565,1,212.39,3.15,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U01566,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01567,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01568,1,415.51,3.11,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01569,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U01570,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U01571,2,0.0,1.9849999999999999,2,2,2,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U01572,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U01573,2,243.96,3.545,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U01574,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U01575,10,79.751,3.112,10,4,4,Cybersecurity,Advanced,2.5,0.4,0.4,1
+U01576,2,0.0,2.605,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U01577,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01578,12,92.17,2.9958333333333336,11,10,4,Cybersecurity,Intermediate,1.2,0.8333333333333334,0.3333333333333333,1
+U01579,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U01580,2,197.13,1.54,2,2,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01581,2,107.61500000000001,2.595,2,2,2,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U01583,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U01585,10,59.209999999999994,3.4120000000000004,10,5,2,Finance,Beginner,2.0,0.5,0.2,1
+U01586,11,108.51181818181819,3.24,10,9,2,Artificial Intelligence,Beginner,1.2222222222222223,0.8181818181818182,0.18181818181818182,1
+U01587,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01588,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U01589,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U01590,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U01591,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U01592,3,0.0,1.9533333333333334,3,3,1,Cybersecurity,Advanced,1.0,1.0,0.3333333333333333,0
+U01594,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01595,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U01596,2,0.0,2.3899999999999997,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01597,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01599,1,0.0,2.98,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U01600,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U01601,2,173.355,2.87,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U01602,11,79.21818181818182,3.2781818181818183,11,8,4,Artificial Intelligence,Advanced,1.375,0.7272727272727273,0.36363636363636365,1
+U01603,2,44.795,2.1350000000000002,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U01604,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U01606,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U01607,1,89.59,2.68,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01608,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U01609,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U01611,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U01612,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U01613,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U01615,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01616,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U01618,12,70.42416666666666,3.1841666666666666,12,8,5,Marketing,Advanced,1.5,0.6666666666666666,0.4166666666666667,1
+U01619,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01620,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01621,2,0.0,1.905,2,2,2,Business,Advanced,1.0,1.0,1.0,0
+U01622,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01625,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01626,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U01627,8,35.72875,3.0225,8,5,3,Cybersecurity,Advanced,1.6,0.625,0.375,1
+U01628,9,79.31666666666666,2.461111111111111,9,6,5,Digital Marketing,Advanced,1.5,0.6666666666666666,0.5555555555555556,1
+U01629,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U01631,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01632,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01633,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U01635,8,86.16,2.6375,7,7,6,Business,Advanced,1.1428571428571428,0.875,0.75,1
+U01636,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01637,12,120.69166666666666,3.794166666666667,12,9,2,Digital Marketing,Beginner,1.3333333333333333,0.75,0.16666666666666666,1
+U01638,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U01639,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U01640,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U01641,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U01642,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01644,2,243.96,4.29,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U01645,2,0.0,3.055,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U01646,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U01647,10,129.769,3.3850000000000002,10,8,2,Artificial Intelligence,Intermediate,1.25,0.8,0.2,1
+U01648,3,39.48666666666667,2.53,3,2,2,Machine Learning,Advanced,1.5,0.6666666666666666,0.6666666666666666,1
+U01649,9,148.24555555555557,2.6444444444444444,9,7,3,Artificial Intelligence,Intermediate,1.2857142857142858,0.7777777777777778,0.3333333333333333,1
+U01650,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01651,1,212.39,3.15,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U01652,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U01654,13,176.6176923076923,3.0084615384615385,13,9,7,Business,Advanced,1.4444444444444444,0.6923076923076923,0.5384615384615384,1
+U01656,10,91.887,3.021,10,6,4,Cybersecurity,Advanced,1.6666666666666667,0.6,0.4,1
+U01657,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01658,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U01659,2,163.995,3.0949999999999998,2,1,0,Project Management,Beginner,2.0,0.5,0.0,1
+U01660,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01662,12,144.905,3.2841666666666662,12,9,4,Design,Beginner,1.3333333333333333,0.75,0.3333333333333333,1
+U01663,2,0.0,3.0,2,2,0,Marketing,Beginner,1.0,1.0,0.0,0
+U01665,4,0.0,3.9575,3,3,0,Data Science,Beginner,1.3333333333333333,0.75,0.0,1
+U01666,11,34.25454545454546,2.693636363636364,10,8,5,Design,Beginner,1.375,0.7272727272727273,0.45454545454545453,1
+U01667,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U01668,1,0.0,1.13,1,1,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U01669,2,26.93,3.575,2,2,0,Finance,Beginner,1.0,1.0,0.0,0
+U01671,13,64.61,2.7507692307692304,13,9,4,Finance,Beginner,1.4444444444444444,0.6923076923076923,0.3076923076923077,1
+U01672,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U01673,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U01674,12,61.097500000000004,2.6958333333333333,12,8,4,Cybersecurity,Beginner,1.5,0.6666666666666666,0.3333333333333333,1
+U01675,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01676,1,0.0,4.79,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U01677,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01678,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U01679,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01680,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01681,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U01682,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U01684,2,0.0,1.9849999999999999,2,2,2,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U01685,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U01687,2,0.0,3.885,2,1,2,Marketing,Advanced,2.0,0.5,1.0,1
+U01688,2,0.0,3.15,2,2,1,Marketing,Advanced,1.0,1.0,0.5,0
+U01689,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U01690,4,0.0,4.3075,4,4,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01691,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01692,4,184.75,3.1875,4,3,1,Artificial Intelligence,Beginner,1.3333333333333333,0.75,0.25,1
+U01693,2,138.185,2.6950000000000003,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U01694,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U01695,10,98.588,2.807,10,7,4,Design,Advanced,1.4285714285714286,0.7,0.4,1
+U01696,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U01697,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01698,1,0.0,1.13,1,1,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U01699,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U01702,11,87.00181818181818,3.469090909090909,11,8,4,Business,Advanced,1.375,0.7272727272727273,0.36363636363636365,1
+U01703,3,162.64000000000001,3.516666666666667,3,3,2,Business,Advanced,1.0,1.0,0.6666666666666666,0
+U01704,2,44.795,3.8100000000000005,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01705,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01706,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01707,3,39.68,4.16,3,3,1,Cybersecurity,Advanced,1.0,1.0,0.3333333333333333,0
+U01708,11,131.24363636363637,2.5772727272727276,11,8,2,Finance,Intermediate,1.375,0.7272727272727273,0.18181818181818182,1
+U01709,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01710,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01711,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U01712,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U01713,2,28.66,3.2350000000000003,2,2,1,Machine Learning,Advanced,1.0,1.0,0.5,0
+U01714,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01715,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U01716,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01717,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01718,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01720,10,137.95999999999998,3.132,10,6,4,Data Science,Advanced,1.6666666666666667,0.6,0.4,1
+U01721,9,90.03222222222222,3.4333333333333336,9,7,3,Artificial Intelligence,Advanced,1.2857142857142858,0.7777777777777778,0.3333333333333333,1
+U01722,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01724,10,122.777,3.4560000000000004,9,8,4,Design,Advanced,1.25,0.8,0.4,1
+U01725,2,0.0,1.325,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U01726,10,100.79,2.912,10,7,5,Design,Advanced,1.4285714285714286,0.7,0.5,1
+U01727,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01728,1,0.0,2.98,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U01729,11,157.0290909090909,3.0,11,9,5,Data Science,Advanced,1.2222222222222223,0.8181818181818182,0.45454545454545453,1
+U01730,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01731,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U01732,2,0.0,4.585,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U01733,4,143.985,3.085,4,4,1,Data Science,Intermediate,1.0,1.0,0.25,0
+U01734,3,148.35333333333332,2.32,3,3,1,Business,Intermediate,1.0,1.0,0.3333333333333333,0
+U01735,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01736,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01738,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01741,2,0.0,2.95,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01742,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U01744,4,166.315,3.9625,4,4,2,Business,Advanced,1.0,1.0,0.5,0
+U01745,8,152.32625,3.46375,8,5,1,Artificial Intelligence,Beginner,1.6,0.625,0.125,1
+U01746,9,105.46555555555555,3.538888888888889,9,7,2,Programming,Beginner,1.2857142857142858,0.7777777777777778,0.2222222222222222,1
+U01747,4,44.335,3.6925,4,4,1,Digital Marketing,Intermediate,1.0,1.0,0.25,0
+U01750,4,156.91500000000002,3.435,4,4,0,Business,Beginner,1.0,1.0,0.0,0
+U01751,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01752,3,70.79666666666667,2.84,3,3,2,Design,Advanced,1.0,1.0,0.6666666666666666,0
+U01753,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01754,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01756,2,0.0,1.505,2,2,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U01757,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01758,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U01759,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01760,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01761,2,0.0,2.44,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U01762,12,22.540833333333335,3.6,11,9,6,Marketing,Advanced,1.3333333333333333,0.75,0.5,1
+U01763,1,248.1,1.2,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01764,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01765,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U01766,3,207.6933333333333,2.9633333333333334,3,3,2,Cybersecurity,Advanced,1.0,1.0,0.6666666666666666,0
+U01767,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01768,2,0.0,4.19,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U01769,4,13.465,3.1875,4,4,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01770,2,0.0,4.695,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U01771,3,115.82999999999998,2.2133333333333334,3,3,3,Design,Advanced,1.0,1.0,1.0,0
+U01772,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U01773,10,157.95,2.864,10,7,3,Artificial Intelligence,Beginner,1.4285714285714286,0.7,0.3,1
+U01774,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U01775,2,0.0,3.0999999999999996,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U01776,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01778,2,0.0,4.055,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01779,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U01780,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U01781,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U01782,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01783,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01785,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U01786,11,97.63909090909091,3.4,11,8,5,Cybersecurity,Advanced,1.375,0.7272727272727273,0.45454545454545453,1
+U01787,2,133.465,3.285,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U01788,2,44.795,3.7350000000000003,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U01789,10,109.54199999999999,3.467,10,8,4,Cybersecurity,Beginner,1.25,0.8,0.4,1
+U01790,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01791,2,26.93,3.63,2,2,1,Finance,Advanced,1.0,1.0,0.5,0
+U01792,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U01793,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01794,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01795,11,104.14181818181818,2.747272727272727,11,9,5,Machine Learning,Advanced,1.2222222222222223,0.8181818181818182,0.45454545454545453,1
+U01796,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01797,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01800,2,124.05,2.4,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01801,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01802,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01803,2,171.305,4.08,2,2,0,Project Management,Beginner,1.0,1.0,0.0,0
+U01804,2,0.0,3.71,2,2,1,Digital Marketing,Advanced,1.0,1.0,0.5,0
+U01805,13,33.22769230769231,2.869230769230769,13,9,4,Web Development,Beginner,1.4444444444444444,0.6923076923076923,0.3076923076923077,1
+U01806,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U01807,2,245.45,3.7649999999999997,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U01808,2,236.14,4.7,2,2,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01809,8,61.095,3.7125000000000004,8,6,3,Digital Marketing,Advanced,1.3333333333333333,0.75,0.375,1
+U01810,10,73.005,2.648,9,6,5,Business,Advanced,1.6666666666666667,0.6,0.5,1
+U01812,10,41.803,2.877,10,8,5,Data Science,Advanced,1.25,0.8,0.5,1
+U01813,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01814,3,157.42666666666665,2.8266666666666667,3,3,1,Machine Learning,Advanced,1.0,1.0,0.3333333333333333,0
+U01815,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U01816,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01817,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01818,2,26.93,3.5949999999999998,2,2,0,Finance,Beginner,1.0,1.0,0.0,0
+U01819,1,0.0,4.79,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U01820,12,157.30083333333334,2.6991666666666667,12,9,4,Business,Beginner,1.3333333333333333,0.75,0.3333333333333333,1
+U01821,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01822,11,29.817272727272726,2.86,11,8,4,Machine Learning,Beginner,1.375,0.7272727272727273,0.36363636363636365,1
+U01823,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U01825,11,37.77363636363636,3.049090909090909,10,6,2,Machine Learning,Intermediate,1.8333333333333333,0.5454545454545454,0.18181818181818182,1
+U01826,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01828,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U01829,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U01831,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01832,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01833,1,0.0,4.79,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U01836,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01837,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U01838,2,0.0,4.015,2,2,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01840,10,46.083000000000006,3.132,10,7,4,Machine Learning,Advanced,1.4285714285714286,0.7,0.4,1
+U01841,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01842,11,78.84727272727272,3.3445454545454543,10,9,3,Machine Learning,Beginner,1.2222222222222223,0.8181818181818182,0.2727272727272727,1
+U01843,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01844,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01845,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01846,2,58.84,3.755,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U01847,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01850,2,59.52,3.175,2,2,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01851,2,0.0,2.51,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U01852,4,128.325,2.9425,4,4,1,Cybersecurity,Intermediate,1.0,1.0,0.25,0
+U01853,1,89.59,2.68,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01854,11,105.43272727272728,3.4527272727272726,11,8,4,Finance,Advanced,1.375,0.7272727272727273,0.36363636363636365,1
+U01855,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U01856,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01857,2,26.93,3.46,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U01858,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U01859,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U01860,2,243.96,2.46,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U01861,2,47.605000000000004,3.02,2,1,2,Web Development,Advanced,2.0,0.5,1.0,1
+U01862,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U01865,3,0.0,2.1266666666666665,3,3,1,Cybersecurity,Advanced,1.0,1.0,0.3333333333333333,0
+U01866,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U01867,12,74.34166666666667,3.36,12,8,2,Artificial Intelligence,Beginner,1.5,0.6666666666666666,0.16666666666666666,1
+U01868,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U01871,8,66.64875,3.21625,8,5,3,Cybersecurity,Intermediate,1.6,0.625,0.375,1
+U01872,12,140.84583333333333,3.4333333333333336,12,10,3,Business,Intermediate,1.2,0.8333333333333334,0.25,1
+U01873,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01874,1,415.51,3.11,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01876,13,74.75538461538461,3.465384615384615,13,7,3,Finance,Beginner,1.8571428571428572,0.5384615384615384,0.23076923076923078,1
+U01877,9,135.49555555555557,2.6933333333333334,9,7,4,Marketing,Advanced,1.2857142857142858,0.7777777777777778,0.4444444444444444,1
+U01879,11,155.9709090909091,2.6554545454545457,11,7,5,Business,Advanced,1.5714285714285714,0.6363636363636364,0.45454545454545453,1
+U01880,2,0.0,4.585,2,2,0,Design,Beginner,1.0,1.0,0.0,0
+U01881,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U01882,3,31.736666666666668,3.063333333333334,3,2,3,Web Development,Advanced,1.5,0.6666666666666666,1.0,1
+U01883,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01884,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U01887,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01888,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01889,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01890,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U01891,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01892,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U01893,11,86.49818181818182,3.0954545454545452,11,7,3,Business,Beginner,1.5714285714285714,0.6363636363636364,0.2727272727272727,1
+U01894,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U01895,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01896,9,108.76444444444445,3.2044444444444444,9,8,0,Cybersecurity,Intermediate,1.125,0.8888888888888888,0.0,1
+U01897,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01898,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U01899,2,0.0,3.0999999999999996,2,2,0,Programming,Beginner,1.0,1.0,0.0,0
+U01900,7,186.7942857142857,2.7685714285714282,7,5,4,Business,Advanced,1.4,0.7142857142857143,0.5714285714285714,1
+U01901,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U01902,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U01903,8,125.74125000000001,3.055,8,5,3,Artificial Intelligence,Advanced,1.6,0.625,0.375,1
+U01904,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U01905,2,245.45,2.915,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01906,14,81.9707142857143,2.5235714285714286,14,10,5,Marketing,Advanced,1.4,0.7142857142857143,0.35714285714285715,1
+U01907,1,89.59,2.68,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01908,8,47.9175,3.29875,8,6,2,Design,Beginner,1.3333333333333333,0.75,0.25,1
+U01909,3,12.63,1.68,3,3,2,Machine Learning,Advanced,1.0,1.0,0.6666666666666666,0
+U01910,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U01911,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01912,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01913,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01915,2,226.7,2.205,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U01916,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U01917,10,94.715,2.628,10,7,4,Artificial Intelligence,Advanced,1.4285714285714286,0.7,0.4,1
+U01918,12,71.78666666666666,2.6408333333333336,11,8,5,Data Science,Advanced,1.5,0.6666666666666666,0.4166666666666667,1
+U01919,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01920,11,92.83727272727273,3.25,11,6,4,Data Science,Advanced,1.8333333333333333,0.5454545454545454,0.36363636363636365,1
+U01921,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01922,2,0.0,3.295,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U01924,1,89.59,2.68,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01925,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01926,10,118.953,3.318,10,8,1,Machine Learning,Intermediate,1.25,0.8,0.1,1
+U01928,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U01929,11,70.22454545454546,2.9745454545454546,10,7,3,Cybersecurity,Intermediate,1.5714285714285714,0.6363636363636364,0.2727272727272727,1
+U01930,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U01931,8,123.21875,2.45125,8,5,2,Machine Learning,Intermediate,1.6,0.625,0.25,1
+U01932,1,415.51,3.11,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01933,2,0.0,3.7800000000000002,2,2,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U01934,10,123.244,3.2939999999999996,10,7,6,Artificial Intelligence,Advanced,1.4285714285714286,0.7,0.6,1
+U01935,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U01936,2,0.0,4.1850000000000005,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U01938,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01939,2,59.52,2.865,2,2,1,Finance,Advanced,1.0,1.0,0.5,0
+U01940,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01941,1,89.59,2.68,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U01942,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U01943,11,125.5190909090909,3.6463636363636365,10,7,2,Cybersecurity,Intermediate,1.5714285714285714,0.6363636363636364,0.18181818181818182,1
+U01944,2,0.0,3.875,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U01945,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U01946,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U01947,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U01949,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U01951,2,0.0,3.035,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U01953,12,105.28750000000001,3.6050000000000004,12,9,5,Data Science,Advanced,1.3333333333333333,0.75,0.4166666666666667,1
+U01954,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U01956,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U01958,11,138.50363636363636,3.022727272727273,11,8,4,Finance,Intermediate,1.375,0.7272727272727273,0.36363636363636365,1
+U01959,8,104.32875,3.5475000000000003,7,6,5,Design,Advanced,1.3333333333333333,0.75,0.625,1
+U01960,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U01961,10,78.588,3.0810000000000004,10,7,2,Project Management,Beginner,1.4285714285714286,0.7,0.2,1
+U01962,10,123.04,3.5509999999999997,10,9,3,Design,Intermediate,1.1111111111111112,0.9,0.3,1
+U01964,4,69.0925,3.2125,4,4,2,Data Science,Advanced,1.0,1.0,0.5,0
+U01966,4,144.0225,1.88,4,4,1,Artificial Intelligence,Beginner,1.0,1.0,0.25,0
+U01968,2,207.755,3.7750000000000004,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01969,1,248.1,1.2,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01970,2,0.0,3.465,2,2,1,Digital Marketing,Advanced,1.0,1.0,0.5,0
+U01971,1,0.0,4.79,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U01973,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U01974,2,245.45,4.5,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U01976,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U01977,2,44.795,2.3449999999999998,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U01979,8,121.78375,2.3725,8,7,3,Project Management,Beginner,1.1428571428571428,0.875,0.375,1
+U01981,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U01982,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U01983,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U01984,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U01985,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U01986,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U01987,9,62.132222222222225,3.178888888888889,9,8,2,Data Science,Beginner,1.125,0.8888888888888888,0.2222222222222222,1
+U01988,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U01989,12,64.05499999999999,3.221666666666667,12,8,5,Data Science,Advanced,1.5,0.6666666666666666,0.4166666666666667,1
+U01990,2,0.0,3.07,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U01991,3,121.30333333333333,1.8366666666666667,3,3,2,Business,Advanced,1.0,1.0,0.6666666666666666,0
+U01992,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U01993,13,97.15461538461538,2.9553846153846157,13,8,2,Finance,Intermediate,1.625,0.6153846153846154,0.15384615384615385,1
+U01994,8,37.543749999999996,3.2287500000000002,8,6,3,Data Science,Beginner,1.3333333333333333,0.75,0.375,1
+U01996,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U01997,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U01998,12,89.48583333333333,3.0625,11,9,3,Digital Marketing,Intermediate,1.3333333333333333,0.75,0.25,1
+U01999,2,453.205,3.83,2,1,0,Artificial Intelligence,Beginner,2.0,0.5,0.0,1
+U02000,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02002,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U02003,3,163.63333333333333,3.643333333333333,3,3,2,Artificial Intelligence,Advanced,1.0,1.0,0.6666666666666666,0
+U02004,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U02005,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U02006,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02007,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U02008,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U02009,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02010,11,170.95636363636365,3.430909090909091,11,9,3,Digital Marketing,Beginner,1.2222222222222223,0.8181818181818182,0.2727272727272727,1
+U02012,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02013,2,0.0,4.045,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U02014,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U02015,11,78.77636363636363,3.3072727272727267,9,8,2,Marketing,Beginner,1.375,0.7272727272727273,0.18181818181818182,1
+U02017,2,26.93,3.16,2,2,0,Finance,Beginner,1.0,1.0,0.0,0
+U02018,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02019,2,28.66,4.03,2,1,1,Web Development,Advanced,2.0,0.5,0.5,1
+U02020,1,0.0,1.13,1,1,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U02021,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U02022,10,95.829,2.566,10,8,3,Programming,Beginner,1.25,0.8,0.3,1
+U02023,2,0.0,3.165,2,2,0,Programming,Beginner,1.0,1.0,0.0,0
+U02024,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02025,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02026,1,0.0,1.13,1,1,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U02028,2,0.0,2.6399999999999997,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U02029,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U02030,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U02031,2,59.52,1.94,2,2,0,Finance,Beginner,1.0,1.0,0.0,0
+U02032,2,0.0,3.06,2,2,1,Project Management,Advanced,1.0,1.0,0.5,0
+U02034,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U02035,11,119.95818181818181,2.6463636363636365,11,8,5,Design,Advanced,1.375,0.7272727272727273,0.45454545454545453,1
+U02036,2,44.795,2.245,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U02037,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U02038,6,29.55666666666667,3.775,6,5,2,Project Management,Advanced,1.2,0.8333333333333334,0.3333333333333333,1
+U02039,11,146.21272727272728,3.563636363636364,11,9,3,Artificial Intelligence,Beginner,1.2222222222222223,0.8181818181818182,0.2727272727272727,1
+U02040,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02041,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U02043,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02044,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02045,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U02047,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U02048,1,89.59,2.68,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U02049,1,248.1,1.2,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02050,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02051,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U02052,2,386.485,2.8,2,1,1,Business,Advanced,2.0,0.5,0.5,1
+U02053,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02055,11,99.29818181818182,3.137272727272727,11,9,5,Design,Advanced,1.2222222222222223,0.8181818181818182,0.45454545454545453,1
+U02056,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U02058,10,78.12899999999999,2.923,10,7,2,Artificial Intelligence,Beginner,1.4285714285714286,0.7,0.2,1
+U02059,1,0.0,2.98,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02060,2,0.0,3.0149999999999997,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U02061,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U02063,2,18.945,1.4100000000000001,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U02064,12,162.52666666666667,3.1808333333333336,12,8,4,Artificial Intelligence,Beginner,1.5,0.6666666666666666,0.3333333333333333,1
+U02066,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U02067,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02068,11,69.18,3.222727272727273,11,7,3,Programming,Beginner,1.5714285714285714,0.6363636363636364,0.2727272727272727,1
+U02070,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U02071,11,82.41,3.382727272727273,11,7,2,Artificial Intelligence,Intermediate,1.5714285714285714,0.6363636363636364,0.18181818181818182,1
+U02072,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02073,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02074,8,108.26875,2.97375,8,5,3,Data Science,Advanced,1.6,0.625,0.375,1
+U02076,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02077,11,48.07181818181818,3.3490909090909096,9,8,4,Web Development,Beginner,1.375,0.7272727272727273,0.36363636363636365,1
+U02078,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U02079,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02080,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U02081,2,59.52,2.135,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U02082,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U02083,2,243.96,2.92,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U02084,3,0.26,3.476666666666667,3,3,1,Machine Learning,Intermediate,1.0,1.0,0.3333333333333333,0
+U02086,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U02087,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U02088,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U02089,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02090,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02091,2,0.0,1.52,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02092,1,89.59,2.68,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U02093,2,124.05,2.8200000000000003,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02094,9,43.806666666666665,3.3233333333333333,9,8,1,Finance,Beginner,1.125,0.8888888888888888,0.1111111111111111,1
+U02096,9,90.60444444444445,4.156666666666667,8,7,2,Artificial Intelligence,Intermediate,1.2857142857142858,0.7777777777777778,0.2222222222222222,1
+U02098,9,91.49555555555555,2.576666666666666,9,6,3,Business,Advanced,1.5,0.6666666666666666,0.3333333333333333,1
+U02099,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02100,1,248.1,1.2,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02101,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02102,2,0.0,3.3549999999999995,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U02103,3,157.42666666666665,4.076666666666667,3,2,0,Programming,Beginner,1.5,0.6666666666666666,0.0,1
+U02104,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02105,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02108,1,0.0,1.13,1,1,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U02109,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02111,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02112,2,0.0,4.165,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02113,2,163.995,2.48,2,1,0,Project Management,Beginner,2.0,0.5,0.0,1
+U02114,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02115,1,0.0,1.13,1,1,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U02116,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U02117,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02118,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02119,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02120,2,44.795,2.295,2,2,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U02123,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U02124,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U02125,8,110.17,2.565,8,7,5,Marketing,Advanced,1.1428571428571428,0.875,0.625,1
+U02126,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U02127,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U02129,2,0.0,3.66,2,2,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02130,1,212.39,3.15,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U02131,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02132,2,0.0,3.585,2,2,0,Programming,Beginner,1.0,1.0,0.0,0
+U02133,2,0.39,4.17,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U02134,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U02135,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U02136,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02138,2,245.45,3.1799999999999997,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U02139,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U02141,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U02142,4,53.0975,3.1525,3,4,3,Cybersecurity,Advanced,1.0,1.0,0.75,0
+U02143,2,18.945,1.605,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U02144,12,118.79166666666667,3.045,12,7,2,Artificial Intelligence,Intermediate,1.7142857142857142,0.5833333333333334,0.16666666666666666,1
+U02145,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02147,8,141.14375,3.24625,8,7,2,Web Development,Beginner,1.1428571428571428,0.875,0.25,1
+U02148,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U02149,11,104.98181818181818,3.4790909090909095,10,7,6,Data Science,Advanced,1.5714285714285714,0.6363636363636364,0.5454545454545454,1
+U02150,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02151,8,124.7525,3.705,8,7,1,Finance,Beginner,1.1428571428571428,0.875,0.125,1
+U02152,9,121.70666666666665,2.772222222222222,9,7,2,Project Management,Beginner,1.2857142857142858,0.7777777777777778,0.2222222222222222,1
+U02153,8,156.70875,2.77125,8,8,2,Artificial Intelligence,Beginner,1.0,1.0,0.25,0
+U02154,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02155,12,34.229166666666664,3.105833333333333,12,8,4,Data Science,Beginner,1.5,0.6666666666666666,0.3333333333333333,1
+U02156,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02157,2,0.0,4.215,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U02158,3,249.54999999999998,3.8533333333333335,3,3,1,Design,Advanced,1.0,1.0,0.3333333333333333,0
+U02159,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U02160,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02161,9,6.368888888888889,3.1277777777777778,9,6,5,Data Science,Advanced,1.5,0.6666666666666666,0.5555555555555556,1
+U02162,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02163,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U02165,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02166,1,0.0,1.13,1,1,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U02167,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02168,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U02169,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02170,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02171,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02173,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U02174,9,129.8777777777778,2.978888888888889,9,4,0,Artificial Intelligence,Intermediate,2.25,0.4444444444444444,0.0,1
+U02175,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U02177,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02178,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02179,2,0.0,2.705,2,2,1,Marketing,Advanced,1.0,1.0,0.5,0
+U02180,4,0.0,2.27,4,4,3,Business,Advanced,1.0,1.0,0.75,0
+U02182,2,0.0,2.8,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U02184,2,88.67,3.77,2,2,1,Data Science,Advanced,1.0,1.0,0.5,0
+U02185,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U02186,3,121.30333333333333,2.9766666666666666,3,3,1,Business,Advanced,1.0,1.0,0.3333333333333333,0
+U02187,2,28.66,4.735,2,2,1,Machine Learning,Advanced,1.0,1.0,0.5,0
+U02188,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02189,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02190,3,138.50333333333333,3.346666666666667,3,3,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U02191,3,12.63,1.82,3,2,1,Programming,Beginner,1.5,0.6666666666666666,0.3333333333333333,1
+U02192,2,0.0,3.37,2,2,1,Machine Learning,Advanced,1.0,1.0,0.5,0
+U02193,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02194,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02195,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02197,2,0.0,4.76,2,2,1,Machine Learning,Advanced,1.0,1.0,0.5,0
+U02198,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U02199,6,29.393333333333334,3.221666666666667,6,5,2,Web Development,Advanced,1.2,0.8333333333333334,0.3333333333333333,1
+U02200,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02201,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U02202,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U02204,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U02206,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02207,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02208,1,0.0,2.98,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02209,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U02210,1,0.0,4.79,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02211,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U02212,13,57.649230769230776,2.8623076923076924,13,8,4,Data Science,Beginner,1.625,0.6153846153846154,0.3076923076923077,1
+U02213,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U02214,4,80.735,2.6975000000000002,4,4,1,Business,Beginner,1.0,1.0,0.25,0
+U02215,6,99.13499999999999,3.1133333333333333,6,6,2,Artificial Intelligence,Beginner,1.0,1.0,0.3333333333333333,0
+U02216,2,44.795,2.915,1,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U02217,12,60.23916666666667,2.8508333333333336,12,9,5,Business,Advanced,1.3333333333333333,0.75,0.4166666666666667,1
+U02218,1,0.0,2.98,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02219,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U02220,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02224,7,25.334285714285716,3.0242857142857145,7,5,2,Digital Marketing,Intermediate,1.4,0.7142857142857143,0.2857142857142857,1
+U02225,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02226,2,245.45,3.035,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U02227,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02228,2,0.0,3.9749999999999996,2,2,0,Finance,Beginner,1.0,1.0,0.0,0
+U02229,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02230,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U02231,11,63.66454545454545,3.4099999999999997,11,10,4,Programming,Beginner,1.1,0.9090909090909091,0.36363636363636365,1
+U02232,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02233,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02234,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U02235,2,168.73,2.52,2,2,1,Data Science,Advanced,1.0,1.0,0.5,0
+U02239,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02240,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02241,1,248.1,1.2,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02242,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02243,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U02245,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02248,10,119.453,2.583,10,9,2,Programming,Beginner,1.1111111111111112,0.9,0.2,1
+U02249,2,58.84,2.59,2,2,2,Data Science,Advanced,1.0,1.0,1.0,0
+U02250,8,86.16499999999999,3.6125,8,4,2,Marketing,Beginner,2.0,0.5,0.25,1
+U02252,2,0.0,2.6399999999999997,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U02253,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02254,14,61.46928571428571,2.8249999999999997,14,11,4,Business,Intermediate,1.2727272727272727,0.7857142857142857,0.2857142857142857,1
+U02255,2,44.795,3.16,2,1,0,Artificial Intelligence,Beginner,2.0,0.5,0.0,1
+U02256,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U02257,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02258,12,99.87833333333333,3.080833333333333,12,8,6,Business,Advanced,1.5,0.6666666666666666,0.5,1
+U02259,2,59.52,2.95,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U02260,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U02261,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02262,2,0.0,4.08,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02264,2,207.755,2.195,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02266,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02267,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02268,2,0.0,2.305,2,2,1,Data Science,Advanced,1.0,1.0,0.5,0
+U02270,3,162.64000000000001,3.313333333333333,3,3,2,Business,Advanced,1.0,1.0,0.6666666666666666,0
+U02271,2,28.66,4.595000000000001,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U02272,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U02273,1,0.0,4.79,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02274,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U02275,1,0.0,4.79,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02276,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U02277,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02278,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02279,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U02280,1,415.51,3.11,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U02281,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02282,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02283,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02284,12,89.21416666666666,2.904166666666667,11,8,4,Business,Beginner,1.5,0.6666666666666666,0.3333333333333333,1
+U02285,2,88.67,3.385,2,2,1,Digital Marketing,Advanced,1.0,1.0,0.5,0
+U02287,1,212.39,3.15,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U02288,11,56.24909090909091,2.8463636363636367,11,7,4,Cybersecurity,Advanced,1.5714285714285714,0.6363636363636364,0.36363636363636365,1
+U02289,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02290,11,95.66545454545454,2.9454545454545453,9,8,5,Business,Advanced,1.375,0.7272727272727273,0.45454545454545453,1
+U02291,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02292,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02293,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02294,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U02295,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02296,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U02298,1,119.04,2.75,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U02299,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U02300,13,89.87615384615385,2.963846153846154,11,9,4,Design,Beginner,1.4444444444444444,0.6923076923076923,0.3076923076923077,1
+U02301,12,45.63916666666666,3.4175000000000004,12,8,1,Data Science,Beginner,1.5,0.6666666666666666,0.08333333333333333,1
+U02302,2,142.525,1.935,2,2,0,Business,Beginner,1.0,1.0,0.0,0
+U02303,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02304,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02305,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U02306,10,135.15699999999998,3.396,10,7,3,Business,Beginner,1.4285714285714286,0.7,0.3,1
+U02307,1,248.1,1.2,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02309,3,31.736666666666668,2.5433333333333334,3,2,3,Web Development,Advanced,1.5,0.6666666666666666,1.0,1
+U02310,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U02311,3,39.22666666666667,3.426666666666667,3,2,1,Data Science,Intermediate,1.5,0.6666666666666666,0.3333333333333333,1
+U02312,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02313,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02314,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U02315,11,70.1009090909091,3.440909090909091,11,8,1,Artificial Intelligence,Beginner,1.375,0.7272727272727273,0.09090909090909091,1
+U02317,2,28.66,3.375,2,2,2,Marketing,Advanced,1.0,1.0,1.0,0
+U02318,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U02319,1,248.1,1.2,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02320,3,70.79666666666667,2.73,3,3,2,Digital Marketing,Advanced,1.0,1.0,0.6666666666666666,0
+U02321,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U02324,2,163.01,2.65,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U02325,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U02326,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02327,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02328,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02329,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U02331,2,0.0,1.325,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U02332,2,138.575,3.305,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U02333,2,207.755,2.8899999999999997,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U02334,2,0.39,4.34,2,2,2,Machine Learning,Advanced,1.0,1.0,1.0,0
+U02335,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U02336,12,75.01,2.8091666666666666,12,8,4,Finance,Intermediate,1.5,0.6666666666666666,0.3333333333333333,1
+U02337,8,78.45750000000001,3.12375,8,5,4,Business,Advanced,1.6,0.625,0.5,1
+U02338,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U02339,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U02340,2,18.945,3.015,2,2,1,Machine Learning,Advanced,1.0,1.0,0.5,0
+U02341,9,96.34222222222223,3.522222222222222,9,7,3,Cybersecurity,Advanced,1.2857142857142858,0.7777777777777778,0.3333333333333333,1
+U02342,2,44.795,2.245,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U02343,4,139.97,2.35,4,3,3,Machine Learning,Advanced,1.3333333333333333,0.75,0.75,1
+U02344,9,66.08999999999999,3.108888888888889,8,7,1,Data Science,Beginner,1.2857142857142858,0.7777777777777778,0.1111111111111111,1
+U02345,12,69.61749999999999,3.15,12,7,6,Machine Learning,Advanced,1.7142857142857142,0.5833333333333334,0.5,1
+U02346,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02347,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02349,11,93.48181818181818,3.2345454545454544,11,9,5,Digital Marketing,Advanced,1.2222222222222223,0.8181818181818182,0.45454545454545453,1
+U02350,2,147.51,3.23,2,2,2,Data Science,Advanced,1.0,1.0,1.0,0
+U02351,2,0.0,3.17,2,2,0,Finance,Beginner,1.0,1.0,0.0,0
+U02352,2,149.785,3.92,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02353,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02354,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02355,1,119.04,2.75,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U02356,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U02357,2,0.0,2.79,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U02358,3,263.49,3.3666666666666667,3,3,1,Artificial Intelligence,Beginner,1.0,1.0,0.3333333333333333,0
+U02359,2,0.0,2.58,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02361,2,163.995,2.265,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02362,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02363,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02364,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02365,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02366,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U02367,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02368,1,0.0,2.98,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02369,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02370,8,89.495,3.62,8,6,2,Data Science,Intermediate,1.3333333333333333,0.75,0.25,1
+U02371,7,142.2257142857143,2.942857142857143,7,6,4,Design,Advanced,1.1666666666666667,0.8571428571428571,0.5714285714285714,1
+U02372,2,0.0,4.800000000000001,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02374,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U02375,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02376,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02377,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02378,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U02379,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02380,2,360.14,2.02,2,2,0,Business,Intermediate,1.0,1.0,0.0,0
+U02381,1,415.51,3.11,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U02382,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02383,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U02384,3,39.68,2.5066666666666664,3,3,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02385,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02386,3,0.0,4.363333333333333,3,3,0,Design,Beginner,1.0,1.0,0.0,0
+U02387,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02388,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U02389,2,88.67,3.52,2,2,2,Business,Advanced,1.0,1.0,1.0,0
+U02390,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02391,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U02392,2,106.195,3.3,2,2,1,Digital Marketing,Advanced,1.0,1.0,0.5,0
+U02393,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U02394,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02395,3,0.0,4.3500000000000005,3,3,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02396,1,212.39,3.15,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U02397,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02398,2,124.44,2.545,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U02401,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02403,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U02404,2,26.93,3.575,2,2,0,Finance,Beginner,1.0,1.0,0.0,0
+U02405,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U02406,2,157.13,2.0100000000000002,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U02407,2,0.0,4.3950000000000005,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02408,1,0.0,1.13,1,1,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U02409,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U02410,11,131.28363636363636,3.380909090909091,10,10,5,Digital Marketing,Advanced,1.1,0.9090909090909091,0.45454545454545453,1
+U02411,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02412,1,0.0,2.98,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02413,2,0.0,4.445,2,2,1,Finance,Advanced,1.0,1.0,0.5,0
+U02414,3,157.42666666666665,4.2299999999999995,3,2,0,Programming,Beginner,1.5,0.6666666666666666,0.0,1
+U02415,8,134.92624999999998,3.09,8,5,0,Artificial Intelligence,Beginner,1.6,0.625,0.0,1
+U02416,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02417,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02418,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U02420,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U02421,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U02423,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U02424,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U02425,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02426,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02427,15,59.53333333333333,3.372,15,9,5,Web Development,Advanced,1.6666666666666667,0.6,0.3333333333333333,1
+U02428,2,274.11,4.645,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U02429,2,0.0,1.595,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02430,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U02431,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U02432,11,113.3409090909091,3.083636363636364,10,7,1,Data Science,Beginner,1.5714285714285714,0.6363636363636364,0.09090909090909091,1
+U02433,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U02434,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02436,3,148.55666666666667,2.4666666666666663,3,3,1,Data Science,Beginner,1.0,1.0,0.3333333333333333,0
+U02439,1,276.37,2.72,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02440,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U02441,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02443,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02445,6,85.32333333333334,2.4933333333333336,6,4,1,Machine Learning,Intermediate,1.5,0.6666666666666666,0.16666666666666666,1
+U02446,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U02447,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02448,2,0.0,2.8099999999999996,2,2,1,Design,Advanced,1.0,1.0,0.5,0
+U02449,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U02450,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U02451,2,0.0,3.035,2,2,1,Marketing,Advanced,1.0,1.0,0.5,0
+U02452,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02454,2,0.0,2.335,2,2,2,Business,Advanced,1.0,1.0,1.0,0
+U02455,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02456,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02457,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02459,5,35.468,3.0799999999999996,5,5,2,Design,Advanced,1.0,1.0,0.4,0
+U02461,2,0.0,2.7649999999999997,2,2,2,Business,Advanced,1.0,1.0,1.0,0
+U02462,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U02463,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U02464,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02465,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U02466,4,91.49000000000001,3.285,4,4,1,Artificial Intelligence,Intermediate,1.0,1.0,0.25,0
+U02467,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02468,3,0.0,4.346666666666667,3,3,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02469,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U02470,9,19.211111111111112,2.7466666666666666,9,6,3,Finance,Advanced,1.5,0.6666666666666666,0.3333333333333333,1
+U02471,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U02472,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U02473,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02474,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U02475,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U02476,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U02478,2,245.45,4.24,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02479,3,95.01666666666667,2.45,3,3,0,Business,Beginner,1.0,1.0,0.0,0
+U02480,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U02481,1,0.0,2.98,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02482,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02484,4,71.2625,2.045,4,4,1,Business,Beginner,1.0,1.0,0.25,0
+U02485,10,56.403,3.196,10,6,4,Finance,Beginner,1.6666666666666667,0.6,0.4,1
+U02486,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U02487,1,0.0,2.98,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02488,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02489,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02490,11,0.07090909090909091,3.6072727272727274,11,7,4,Machine Learning,Advanced,1.5714285714285714,0.6363636363636364,0.36363636363636365,1
+U02492,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02494,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U02495,2,44.795,3.5600000000000005,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02496,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02498,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02499,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02501,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U02502,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02503,2,0.0,2.725,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U02504,2,163.01,2.3449999999999998,2,1,1,Business,Advanced,2.0,0.5,0.5,1
+U02506,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U02507,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U02508,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U02509,2,0.0,2.8,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U02511,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U02512,12,77.91250000000001,3.1525,12,8,3,Business,Intermediate,1.5,0.6666666666666666,0.25,1
+U02513,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02514,2,0.0,4.045,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U02515,9,106.4211111111111,3.1100000000000003,9,7,2,Cybersecurity,Beginner,1.2857142857142858,0.7777777777777778,0.2222222222222222,1
+U02516,1,0.0,2.98,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02517,2,232.195,1.9,2,2,2,Data Science,Advanced,1.0,1.0,1.0,0
+U02518,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U02519,2,44.795,3.165,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02520,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02521,3,0.0,4.62,3,3,1,Design,Advanced,1.0,1.0,0.3333333333333333,0
+U02524,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U02525,1,0.0,1.13,1,1,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U02526,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U02527,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U02528,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U02529,3,99.85666666666667,3.9500000000000006,3,3,1,Data Science,Beginner,1.0,1.0,0.3333333333333333,0
+U02530,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02531,3,0.0,3.063333333333334,3,3,1,Cybersecurity,Intermediate,1.0,1.0,0.3333333333333333,0
+U02532,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02533,1,0.0,2.43,1,1,0,Programming,Intermediate,1.0,1.0,0.0,0
+U02534,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U02535,2,163.995,3.12,2,2,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U02536,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U02537,12,146.92083333333332,3.831666666666667,12,8,4,Artificial Intelligence,Advanced,1.5,0.6666666666666666,0.3333333333333333,1
+U02538,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02539,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02540,12,85.69166666666666,3.03,12,10,3,Artificial Intelligence,Intermediate,1.2,0.8333333333333334,0.25,1
+U02541,11,116.75818181818181,3.4590909090909094,11,8,3,Data Science,Beginner,1.375,0.7272727272727273,0.2727272727272727,1
+U02542,10,14.769,2.8920000000000003,10,6,5,Machine Learning,Advanced,1.6666666666666667,0.6,0.5,1
+U02543,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02545,2,0.0,2.92,2,1,0,Cybersecurity,Intermediate,2.0,0.5,0.0,1
+U02547,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02548,2,243.96,3.785,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U02550,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U02551,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02552,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U02554,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02555,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U02557,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02558,4,0.195,3.6725000000000003,4,4,1,Cybersecurity,Intermediate,1.0,1.0,0.25,0
+U02559,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02560,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02561,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U02562,3,108.67333333333333,3.7433333333333336,3,3,0,Business,Intermediate,1.0,1.0,0.0,0
+U02563,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02564,8,145.5875,3.15,8,6,3,Digital Marketing,Advanced,1.3333333333333333,0.75,0.375,1
+U02565,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U02566,12,134.05166666666665,3.2725000000000004,11,9,2,Programming,Beginner,1.3333333333333333,0.75,0.16666666666666666,1
+U02567,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U02568,2,0.0,3.71,2,2,1,Digital Marketing,Advanced,1.0,1.0,0.5,0
+U02569,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02571,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02573,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02574,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U02575,1,0.0,1.13,1,1,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U02576,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U02577,2,142.525,3.035,2,2,0,Business,Beginner,1.0,1.0,0.0,0
+U02579,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U02581,2,173.355,2.67,2,2,1,Marketing,Advanced,1.0,1.0,0.5,0
+U02582,10,52.96,4.04,10,8,2,Cybersecurity,Beginner,1.25,0.8,0.2,1
+U02583,8,80.27250000000001,3.17375,8,8,1,Cybersecurity,Beginner,1.0,1.0,0.125,0
+U02584,2,0.39,3.135,2,2,2,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U02585,2,232.875,1.99,2,2,1,Finance,Advanced,1.0,1.0,0.5,0
+U02586,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02587,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U02588,1,415.51,3.11,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U02590,2,124.05,2.93,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02591,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U02592,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02593,11,130.23,3.439090909090909,11,9,6,Cybersecurity,Advanced,1.2222222222222223,0.8181818181818182,0.5454545454545454,1
+U02596,1,212.39,3.15,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U02597,1,212.39,3.15,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U02598,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02599,2,218.14999999999998,1.955,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U02600,2,311.53999999999996,1.975,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U02601,4,0.0,2.9675000000000002,4,4,1,Artificial Intelligence,Beginner,1.0,1.0,0.25,0
+U02602,8,72.56125,3.6025,8,6,1,Artificial Intelligence,Intermediate,1.3333333333333333,0.75,0.125,1
+U02603,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02604,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02605,9,100.70444444444445,3.0433333333333334,9,6,3,Marketing,Advanced,1.5,0.6666666666666666,0.3333333333333333,1
+U02607,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U02608,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U02609,2,0.0,1.96,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U02610,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U02611,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02612,9,17.436666666666667,3.285555555555556,9,7,3,Programming,Advanced,1.2857142857142858,0.7777777777777778,0.3333333333333333,1
+U02613,2,88.67,3.25,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U02614,11,83.62545454545455,3.561818181818182,11,9,3,Business,Beginner,1.2222222222222223,0.8181818181818182,0.2727272727272727,1
+U02615,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U02616,6,74.87833333333333,2.715,6,5,2,Finance,Advanced,1.2,0.8333333333333334,0.3333333333333333,1
+U02617,4,122.725,3.515,4,4,1,Artificial Intelligence,Intermediate,1.0,1.0,0.25,0
+U02618,2,0.0,2.995,2,1,1,Web Development,Advanced,2.0,0.5,0.5,1
+U02619,1,212.39,3.15,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U02620,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U02621,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02623,9,62.297777777777775,3.22,9,7,4,Marketing,Advanced,1.2857142857142858,0.7777777777777778,0.4444444444444444,1
+U02624,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02625,1,0.0,2.98,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02626,2,106.195,2.88,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U02627,1,0.0,3.45,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U02628,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U02629,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02630,10,27.637,3.435,10,8,3,Design,Beginner,1.25,0.8,0.3,1
+U02631,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02632,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02633,12,83.74583333333334,3.2925,12,8,4,Finance,Intermediate,1.5,0.6666666666666666,0.3333333333333333,1
+U02634,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02635,1,0.0,4.79,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02636,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02637,2,0.39,3.455,2,2,1,Data Science,Advanced,1.0,1.0,0.5,0
+U02638,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02639,1,212.39,3.15,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U02640,2,163.995,2.09,2,2,1,Project Management,Advanced,1.0,1.0,0.5,0
+U02641,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02642,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02643,10,50.726,2.901,10,7,3,Artificial Intelligence,Beginner,1.4285714285714286,0.7,0.3,1
+U02644,3,19.106666666666666,2.8000000000000003,3,3,2,Design,Advanced,1.0,1.0,0.6666666666666666,0
+U02645,7,7.805714285714286,3.1485714285714286,7,5,4,Design,Advanced,1.4,0.7142857142857143,0.5714285714285714,1
+U02646,2,368.01,2.42,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U02647,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02648,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02650,2,124.05,2.94,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02651,10,23.119999999999997,3.2670000000000003,10,8,5,Digital Marketing,Advanced,1.25,0.8,0.5,1
+U02653,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02654,1,415.51,3.11,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U02655,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02657,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U02658,2,142.525,2.08,2,2,0,Business,Beginner,1.0,1.0,0.0,0
+U02659,2,124.05,2.325,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02660,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02661,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02662,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U02663,11,87.56181818181818,3.2118181818181815,11,6,2,Machine Learning,Beginner,1.8333333333333333,0.5454545454545454,0.18181818181818182,1
+U02664,1,0.0,4.79,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02665,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02668,3,19.106666666666666,3.8733333333333335,3,3,2,Design,Advanced,1.0,1.0,0.6666666666666666,0
+U02670,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02671,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02672,13,77.86615384615385,3.3176923076923077,13,9,4,Digital Marketing,Beginner,1.4444444444444444,0.6923076923076923,0.3076923076923077,1
+U02673,1,0.0,2.98,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02674,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U02675,3,115.57,1.5966666666666667,3,3,1,Machine Learning,Advanced,1.0,1.0,0.3333333333333333,0
+U02676,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02677,3,163.63333333333333,3.073333333333333,3,3,2,Artificial Intelligence,Advanced,1.0,1.0,0.6666666666666666,0
+U02679,8,56.6875,3.0025,8,7,3,Business,Advanced,1.1428571428571428,0.875,0.375,1
+U02681,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02682,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U02683,10,209.054,2.939,9,7,3,Artificial Intelligence,Intermediate,1.4285714285714286,0.7,0.3,1
+U02684,12,180.22333333333333,3.265833333333333,12,8,5,Digital Marketing,Advanced,1.5,0.6666666666666666,0.4166666666666667,1
+U02685,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02686,2,0.0,3.1100000000000003,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02687,1,212.39,3.15,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U02688,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U02689,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02690,4,98.565,2.2875,4,2,0,Cybersecurity,Beginner,2.0,0.5,0.0,1
+U02691,1,0.0,3.85,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02692,3,39.22666666666667,3.5400000000000005,3,2,2,Data Science,Advanced,1.5,0.6666666666666666,0.6666666666666666,1
+U02693,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U02694,2,313.78,2.625,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02695,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U02696,1,490.9,4.55,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02697,3,30.123333333333335,3.7866666666666666,3,3,2,Artificial Intelligence,Advanced,1.0,1.0,0.6666666666666666,0
+U02698,8,172.85625,2.7675,8,7,6,Web Development,Advanced,1.1428571428571428,0.875,0.75,1
+U02699,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U02700,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02701,2,212.72,2.545,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U02702,2,0.0,1.635,2,2,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02703,1,0.0,1.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U02704,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02705,2,197.13,1.98,2,2,1,Cybersecurity,Advanced,1.0,1.0,0.5,0
+U02709,10,125.61800000000001,3.1710000000000003,10,8,1,Cybersecurity,Beginner,1.25,0.8,0.1,1
+U02710,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U02711,2,0.0,4.525,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02715,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02716,2,0.0,4.045,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02717,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U02719,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02721,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02724,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02725,1,415.51,3.11,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U02726,4,0.0,3.1825,4,3,2,Marketing,Advanced,1.3333333333333333,0.75,0.5,1
+U02727,2,197.13,3.04,2,2,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02729,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02731,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02732,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U02733,9,52.47555555555555,3.8777777777777778,9,7,4,Design,Advanced,1.2857142857142858,0.7777777777777778,0.4444444444444444,1
+U02734,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U02735,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U02737,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U02738,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U02739,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02740,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02741,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02742,2,142.525,2.1950000000000003,2,2,0,Business,Beginner,1.0,1.0,0.0,0
+U02743,14,57.175714285714285,3.332142857142857,14,8,0,Data Science,Intermediate,1.75,0.5714285714285714,0.0,1
+U02744,1,342.61,4.84,1,1,0,Project Management,Intermediate,1.0,1.0,0.0,0
+U02745,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02746,2,58.84,2.59,2,2,2,Data Science,Advanced,1.0,1.0,1.0,0
+U02747,3,17.953333333333333,2.8333333333333335,3,3,1,Cybersecurity,Beginner,1.0,1.0,0.3333333333333333,0
+U02748,2,0.0,2.615,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U02749,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02750,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02751,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02752,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02753,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U02754,10,83.49,2.62,9,8,8,Marketing,Advanced,1.25,0.8,0.8,1
+U02755,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U02756,2,163.01,2.65,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U02757,1,415.51,3.11,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U02759,2,0.0,3.6500000000000004,2,2,0,Programming,Beginner,1.0,1.0,0.0,0
+U02760,3,124.88000000000001,2.7466666666666666,3,3,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U02761,2,0.0,4.3950000000000005,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02762,2,157.13,2.0100000000000002,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U02764,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02765,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02767,12,114.82083333333333,2.723333333333333,12,8,5,Web Development,Advanced,1.5,0.6666666666666666,0.4166666666666667,1
+U02768,2,236.14,4.17,2,2,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02769,2,331.805,2.155,2,1,0,Artificial Intelligence,Beginner,2.0,0.5,0.0,1
+U02770,8,75.19125,2.8575,8,5,2,Data Science,Beginner,1.6,0.625,0.25,1
+U02771,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U02772,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U02773,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02774,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U02775,11,129.41,3.5627272727272725,9,10,4,Web Development,Advanced,1.1,0.9090909090909091,0.36363636363636365,1
+U02776,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02777,1,0.0,1.28,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02778,2,0.0,4.54,2,2,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02779,2,207.755,3.8949999999999996,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02780,2,0.0,3.83,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U02781,2,243.96,2.775,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U02782,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U02784,1,248.1,1.2,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02786,10,109.126,3.4509999999999996,9,8,3,Machine Learning,Beginner,1.25,0.8,0.3,1
+U02788,7,111.70857142857143,3.467142857142857,7,6,3,Cybersecurity,Intermediate,1.1666666666666667,0.8571428571428571,0.42857142857142855,1
+U02789,3,0.0,2.1133333333333333,3,3,2,Design,Advanced,1.0,1.0,0.6666666666666666,0
+U02790,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U02791,13,70.60692307692308,3.3492307692307692,12,10,2,Design,Beginner,1.3,0.7692307692307693,0.15384615384615385,1
+U02792,11,64.19363636363636,3.2172727272727273,11,8,4,Data Science,Advanced,1.375,0.7272727272727273,0.36363636363636365,1
+U02793,9,92.73666666666666,3.836666666666667,9,7,3,Marketing,Beginner,1.2857142857142858,0.7777777777777778,0.3333333333333333,1
+U02794,2,171.305,3.285,2,2,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U02796,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02797,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U02798,1,0.0,3.02,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02799,1,0.0,4.72,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U02801,3,0.26,3.016666666666667,3,3,1,Data Science,Advanced,1.0,1.0,0.3333333333333333,0
+U02803,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02804,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U02805,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02806,1,0.0,3.93,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02807,4,139.77499999999998,3.495,4,3,2,Digital Marketing,Advanced,1.3333333333333333,0.75,0.5,1
+U02808,1,0.0,4.79,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02809,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U02810,1,0.0,2.14,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02811,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02812,1,119.04,2.75,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U02813,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02814,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02815,4,97.4325,2.81,4,3,4,Digital Marketing,Advanced,1.3333333333333333,0.75,1.0,1
+U02818,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U02819,2,0.0,3.7,2,2,1,Machine Learning,Advanced,1.0,1.0,0.5,0
+U02821,6,140.995,3.106666666666667,6,6,3,Business,Advanced,1.0,1.0,0.5,0
+U02822,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U02823,2,0.0,4.295,2,2,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02824,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U02825,6,205.90666666666667,2.3466666666666667,6,5,1,Business,Beginner,1.2,0.8333333333333334,0.16666666666666666,1
+U02828,2,245.45,3.7649999999999997,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U02829,1,89.59,2.68,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U02830,1,0.0,2.67,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02831,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02832,9,0.08666666666666667,3.21,9,4,4,Machine Learning,Advanced,2.25,0.4444444444444444,0.4444444444444444,1
+U02835,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U02836,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02837,1,0.0,4.44,1,1,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02838,2,418.80499999999995,2.8899999999999997,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U02839,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02841,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02842,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02843,11,117.87818181818183,2.712727272727273,10,7,1,Data Science,Beginner,1.5714285714285714,0.6363636363636364,0.09090909090909091,1
+U02844,7,12.79857142857143,3.6799999999999997,7,5,2,Artificial Intelligence,Beginner,1.4,0.7142857142857143,0.2857142857142857,1
+U02845,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U02846,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02847,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U02849,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02850,8,124.2375,2.86125,8,6,4,Digital Marketing,Advanced,1.3333333333333333,0.75,0.5,1
+U02851,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02852,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02854,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02855,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U02856,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02857,11,91.04545454545455,2.4927272727272727,11,6,4,Project Management,Intermediate,1.8333333333333333,0.5454545454545454,0.36363636363636365,1
+U02858,3,0.0,1.4400000000000002,3,3,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02859,2,327.005,2.1,2,2,0,Business,Beginner,1.0,1.0,0.0,0
+U02860,1,0.78,3.89,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U02861,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U02862,2,0.0,2.9299999999999997,2,2,1,Marketing,Advanced,1.0,1.0,0.5,0
+U02863,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02864,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02865,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02866,2,163.01,3.145,2,2,0,Business,Intermediate,1.0,1.0,0.0,0
+U02867,1,177.34,3.89,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U02868,2,0.0,1.8199999999999998,2,2,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02870,1,0.0,4.51,1,1,0,Design,Beginner,1.0,1.0,0.0,0
+U02871,1,0.0,4.94,1,1,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02872,2,171.305,3.995,2,2,1,Business,Advanced,1.0,1.0,0.5,0
+U02873,3,17.953333333333333,2.64,3,3,1,Business,Advanced,1.0,1.0,0.3333333333333333,0
+U02874,9,97.22444444444444,3.2,9,6,4,Web Development,Advanced,1.5,0.6666666666666666,0.4444444444444444,1
+U02876,1,0.0,1.52,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02878,1,415.51,3.11,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U02879,1,0.0,4.14,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U02880,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02881,3,92.12333333333333,3.193333333333334,3,3,1,Design,Advanced,1.0,1.0,0.3333333333333333,0
+U02882,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U02883,8,185.10500000000002,3.06625,8,5,1,Business,Beginner,1.6,0.625,0.125,1
+U02884,3,0.26,4.05,3,3,1,Data Science,Intermediate,1.0,1.0,0.3333333333333333,0
+U02885,2,171.305,4.675,2,2,0,Design,Beginner,1.0,1.0,0.0,0
+U02886,3,29.863333333333333,3.5033333333333334,3,3,1,Artificial Intelligence,Advanced,1.0,1.0,0.3333333333333333,0
+U02887,3,99.85666666666667,3.3866666666666667,3,3,0,Cybersecurity,Beginner,1.0,1.0,0.0,0
+U02888,1,117.68,2.57,1,1,1,Data Science,Advanced,1.0,1.0,1.0,0
+U02889,1,326.02,2.69,1,1,0,Business,Intermediate,1.0,1.0,0.0,0
+U02890,1,0.0,4.66,1,1,0,Digital Marketing,Intermediate,1.0,1.0,0.0,0
+U02891,3,234.1,2.7566666666666664,3,2,1,Data Science,Beginner,1.5,0.6666666666666666,0.3333333333333333,1
+U02892,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02893,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02894,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02895,1,53.86,2.47,1,1,0,Finance,Beginner,1.0,1.0,0.0,0
+U02896,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02897,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02898,2,0.39,4.17,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U02899,11,29.817272727272726,3.3227272727272723,11,7,1,Programming,Beginner,1.5714285714285714,0.6363636363636364,0.09090909090909091,1
+U02901,1,0.0,2.38,1,1,1,Cybersecurity,Advanced,1.0,1.0,1.0,0
+U02902,1,0.0,2.2,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U02903,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02904,1,346.71,1.23,1,1,1,Project Management,Advanced,1.0,1.0,1.0,0
+U02905,2,59.52,2.38,2,2,1,Finance,Advanced,1.0,1.0,0.5,0
+U02906,2,59.52,3.445,2,1,0,Finance,Beginner,2.0,0.5,0.0,1
+U02907,2,207.755,2.8899999999999997,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U02908,1,0.0,2.88,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02909,11,109.5809090909091,3.436363636363636,11,8,2,Artificial Intelligence,Beginner,1.375,0.7272727272727273,0.18181818181818182,1
+U02910,1,0.0,2.0,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02912,1,212.39,3.15,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U02913,1,0.0,1.91,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02914,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U02915,10,0.0,3.3240000000000003,10,6,2,Marketing,Intermediate,1.6666666666666667,0.6,0.2,1
+U02916,11,125.30363636363636,3.189090909090909,10,7,1,Business,Beginner,1.5714285714285714,0.6363636363636364,0.09090909090909091,1
+U02918,2,0.0,2.8600000000000003,2,2,0,Digital Marketing,Beginner,1.0,1.0,0.0,0
+U02919,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U02920,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02923,2,163.995,2.48,2,1,0,Project Management,Beginner,2.0,0.5,0.0,1
+U02925,3,171.1,2.566666666666667,3,3,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02926,1,0.0,3.15,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02927,13,91.73923076923077,2.838461538461538,13,9,4,Business,Beginner,1.4444444444444444,0.6923076923076923,0.3076923076923077,1
+U02928,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U02929,1,472.28,4.74,1,1,0,Programming,Beginner,1.0,1.0,0.0,0
+U02930,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U02931,9,17.436666666666667,2.3744444444444444,9,5,3,Data Science,Intermediate,1.8,0.5555555555555556,0.3333333333333333,1
+U02932,1,0.0,3.32,1,1,0,Web Development,Beginner,1.0,1.0,0.0,0
+U02933,1,0.0,4.45,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02935,2,350.28,2.535,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02936,1,0.0,2.61,1,1,1,Design,Advanced,1.0,1.0,1.0,0
+U02937,10,59.048,2.723,10,6,3,Finance,Intermediate,1.6666666666666667,0.6,0.3,1
+U02939,1,0.0,3.6,1,1,0,Data Science,Intermediate,1.0,1.0,0.0,0
+U02940,1,0.0,1.13,1,1,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U02941,10,90.75,3.1390000000000002,10,8,4,Web Development,Advanced,1.25,0.8,0.4,1
+U02942,2,207.755,2.46,2,2,1,Artificial Intelligence,Advanced,1.0,1.0,0.5,0
+U02943,1,0.0,4.11,1,1,0,Marketing,Intermediate,1.0,1.0,0.0,0
+U02944,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U02945,9,143.90444444444444,2.502222222222222,9,6,3,Artificial Intelligence,Beginner,1.5,0.6666666666666666,0.3333333333333333,1
+U02947,8,114.01624999999999,3.3225,8,6,2,Artificial Intelligence,Beginner,1.3333333333333333,0.75,0.25,1
+U02948,1,0.0,3.65,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02949,1,487.92,3.64,1,1,1,Business,Advanced,1.0,1.0,1.0,0
+U02950,3,114.20333333333333,3.7866666666666666,3,3,1,Design,Advanced,1.0,1.0,0.3333333333333333,0
+U02952,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02953,1,285.05,1.96,1,1,0,Business,Beginner,1.0,1.0,0.0,0
+U02954,2,243.96,3.01,2,2,2,Business,Advanced,1.0,1.0,1.0,0
+U02955,1,57.32,4.74,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02956,2,26.93,1.875,2,2,0,Finance,Beginner,1.0,1.0,0.0,0
+U02958,9,94.49888888888889,2.8,9,6,3,Business,Beginner,1.5,0.6666666666666666,0.3333333333333333,1
+U02959,2,138.185,2.85,2,2,2,Design,Advanced,1.0,1.0,1.0,0
+U02960,1,299.57,3.74,1,1,0,Data Science,Beginner,1.0,1.0,0.0,0
+U02962,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U02964,1,0.0,4.73,1,1,0,Machine Learning,Intermediate,1.0,1.0,0.0,0
+U02965,1,327.99,1.51,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U02966,4,0.0,3.52,4,4,2,Business,Advanced,1.0,1.0,0.5,0
+U02967,1,0.0,2.01,1,1,1,Marketing,Advanced,1.0,1.0,1.0,0
+U02968,1,212.39,3.15,1,1,1,Digital Marketing,Advanced,1.0,1.0,1.0,0
+U02969,12,98.14833333333333,2.8433333333333333,12,10,5,Business,Beginner,1.2,0.8333333333333334,0.4166666666666667,1
+U02970,1,89.59,2.68,1,1,0,Artificial Intelligence,Intermediate,1.0,1.0,0.0,0
+U02971,9,86.32111111111111,2.9044444444444446,9,8,5,Artificial Intelligence,Advanced,1.125,0.8888888888888888,0.5555555555555556,1
+U02972,2,290.245,3.615,2,1,0,Artificial Intelligence,Beginner,2.0,0.5,0.0,1
+U02973,1,0.0,1.13,1,1,0,Machine Learning,Beginner,1.0,1.0,0.0,0
+U02974,10,120.60799999999999,3.812,10,7,1,Artificial Intelligence,Beginner,1.4285714285714286,0.7,0.1,1
+U02975,1,0.0,3.64,1,1,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02976,13,92.22076923076922,3.2792307692307694,13,8,5,Business,Advanced,1.625,0.6153846153846154,0.38461538461538464,1
+U02977,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0
+U02978,3,0.0,2.6233333333333335,3,3,1,Design,Beginner,1.0,1.0,0.3333333333333333,0
+U02980,10,51.96099999999999,3.229,9,7,2,Finance,Beginner,1.4285714285714286,0.7,0.2,1
+U02981,12,98.08333333333333,2.85,12,8,4,Programming,Beginner,1.5,0.6666666666666666,0.3333333333333333,1
+U02982,1,0.0,4.68,1,1,0,Project Management,Beginner,1.0,1.0,0.0,0
+U02983,1,0.0,4.1,1,1,0,Finance,Intermediate,1.0,1.0,0.0,0
+U02984,8,144.815,3.65875,7,6,3,Project Management,Advanced,1.3333333333333333,0.75,0.375,1
+U02986,2,295.355,3.02,2,2,0,Artificial Intelligence,Beginner,1.0,1.0,0.0,0
+U02989,7,81.77714285714286,3.427142857142857,7,7,2,Artificial Intelligence,Intermediate,1.0,1.0,0.2857142857142857,0
+U02990,2,236.14,3.165,2,2,1,Finance,Advanced,1.0,1.0,0.5,0
+U02992,8,139.18875,3.19375,8,6,1,Business,Intermediate,1.3333333333333333,0.75,0.125,1
+U02993,1,0.0,1.59,1,1,1,Finance,Advanced,1.0,1.0,1.0,0
+U02994,13,82.26461538461538,2.5292307692307694,13,8,4,Business,Beginner,1.625,0.6153846153846154,0.3076923076923077,1
+U02995,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U02997,1,0.0,1.81,1,1,1,Machine Learning,Advanced,1.0,1.0,1.0,0
+U02999,1,37.89,1.3,1,1,1,Web Development,Advanced,1.0,1.0,1.0,0
+U03000,1,394.26,1.35,1,1,0,Cybersecurity,Intermediate,1.0,1.0,0.0,0

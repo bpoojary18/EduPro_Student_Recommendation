@@ -1,0 +1,4 @@
+Metric,Original Method,Improved Method,Improvement
+Precision@5,0.0478,0.0522,0.004400000000000001
+Hit Rate@5,0.2129,0.2341,0.021199999999999997
+Recommendation Coverage,0.2833,0.7167,0.4334
