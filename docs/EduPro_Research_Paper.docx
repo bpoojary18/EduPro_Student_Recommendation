@@ -1,0 +1,192 @@
+STUDENT SEGMENTATION AND PERSONALIZED COURSE RECOMMENDATION SYSTEM FOR EDUPRO
+
+ABSTRACT
+
+The growth of online learning platforms has increased the need for personalized course recommendations. This project focuses on analyzing student learning behaviour and recommending suitable courses using data science and machine learning techniques.
+
+The dataset consists of 3,000 students, 60 courses and 10,000 transaction records. Data cleaning, exploratory data analysis and feature engineering were performed to understand student preferences and enrollment patterns. K-Means and Hierarchical Clustering were used to segment students based on their learning behaviour.
+
+A personalized recommendation system was developed using cluster-based popularity, course ratings, preferred categories and course levels. The improved method achieved a Precision@5 of 5.22%, Hit Rate@5 of 23.41% and Recommendation Coverage of 71.67%.
+
+An interactive Streamlit dashboard was also developed to explore student profiles, visualize clusters, display course recommendations and compare model performance.
+
+Keywords: Student Segmentation, Course Recommendation, Machine Learning, K-Means Clustering, Education Analytics, Personalized Learning.
+
+2. INTRODUCTION
+
+Online learning platforms provide students with access to a wide range of educational courses. However, finding suitable courses can be difficult because students have different interests, learning behaviours and skill levels.
+
+The EduPro project aims to improve the course discovery process through student data analysis and personalized recommendations. It uses educational data to identify learning patterns and group students with similar behaviours.
+
+Machine learning techniques, including K-Means and Hierarchical Clustering, are used for student segmentation. A personalized recommendation approach is then applied to suggest relevant courses based on student preferences, course ratings and cluster-based popularity.
+
+The project also includes an interactive Streamlit dashboard that helps users explore student profiles, understand learning groups and view course recommendations.
+
+3. PROBLEM STATEMENT AND OBJECTIVES
+
+3.1 Problem Statement
+
+Online learning platforms offer many courses, making it difficult for students to identify courses that match their interests and learning levels. A lack of personalized recommendations may lead to difficulty in course discovery. Therefore, a data-driven system is needed to analyze student behaviour, identify learning patterns and recommend suitable courses.
+
+3.2 Objectives
+
+The main objectives of this project are:
+
+1. To analyze student enrollment patterns and learning behaviour.
+2. To clean and preprocess the educational dataset.
+3. To identify meaningful student features through feature engineering.
+4. To segment students using K-Means and Hierarchical Clustering.
+5. To develop a personalized course recommendation system.
+6. To evaluate recommendation performance using suitable metrics.
+7. To develop an interactive dashboard for displaying student insights and recommendations.
+
+4. DATASET DESCRIPTION
+
+The EduPro project uses an educational dataset containing student information, course details, teacher information and transaction records.
+
+The dataset consists of four sheets:
+
+Dataset| Records| Description
+Users| 3,000| Student details such as ID, name, age and gender.
+Teachers| 60| Teacher information.
+Courses| 60| Course names, categories, levels, prices and ratings.
+Transactions| 10,000| Student enrollment and course purchase records.
+
+The dataset was used to analyze student behaviour, identify course preferences and develop personalized course recommendations.
+
+4.1 Dataset Overview
+
+- Total students: 3,000
+- Total courses: 60
+- Total teachers: 60
+- Total transaction records: 10,000
+
+The transaction records cover the period from January 2025 to December 2025.
+
+6. EVALUATION METRICS
+
+The project uses clustering and recommendation metrics to evaluate the system's performance.
+
+6.1 Silhouette Score
+
+Measures how well students are grouped within their clusters. A higher score indicates better-defined clusters.
+
+6.2 Precision@5
+
+Measures the proportion of relevant courses among the top five recommended courses.
+
+6.3 Hit Rate@5
+
+Measures the percentage of students who receive at least one relevant course in their top five recommendations.
+
+6.4 Recommendation Coverage
+
+Measures the proportion of unique courses recommended out of all available courses. It helps evaluate the variety of recommendations.
+
+7. EXPLORATORY FINDINGS AND RESULTS
+
+Exploratory Data Analysis (EDA) helped identify student enrollment patterns, course preferences and transaction trends.
+
+The key findings were:
+
+1. The dataset contains 3,000 students and 10,000 transaction records.
+2. No missing values were found in the dataset.
+3. Out of 60 courses, 38 were free and 22 were paid.
+4. Student enrollment patterns varied across course categories and levels.
+5. Course ratings ranged from 1.13 to 4.94, with an average rating of approximately 3.10.
+
+These findings helped in understanding learner behaviour and developing the student segmentation and recommendation system.
+
+8. MODEL PERFORMANCE COMPARISON
+
+Two recommendation approaches were evaluated using the same testing strategy.
+
+Evaluation Metric| Original Method| Improved Method
+Precision@5| 4.78%| 5.22%
+Hit Rate@5| 21.29%| 23.41%
+Recommendation Coverage| 28.33%| 71.67%
+
+The improved method combines cluster-based popularity with course ratings, preferred categories and course levels.
+
+The results show improvements in recommendation relevance and course coverage. The improved method provides a wider variety of course recommendations.
+
+9. KEY PERFORMANCE INDICATORS
+
+The final system achieved the following performance results:
+
+- K-Means Silhouette Score: 0.5317
+- Hierarchical Clustering Silhouette Score: 0.5163
+- Precision@5: 5.22%
+- Hit Rate@5: 23.41%
+- Recommendation Coverage: 71.67%
+
+The clustering results indicate meaningful student groups. The improved recommendation method achieved better precision, hit rate and coverage than the original method.
+
+10. STREAMLIT DASHBOARD
+
+An interactive dashboard was developed using Streamlit to present the project results in a user-friendly format.
+
+The dashboard includes:
+
+1. Project Overview
+2. Learner Profile Explorer
+3. Student Cluster Analysis
+4. Personalized Course Recommendations
+5. Recommendation Performance Comparison
+6. Cluster Profile Insights
+7. Project Reports Download
+8. Project Methodology
+9. Results and Key Findings
+10. Technologies Used
+
+The dashboard allows users to explore student profiles, understand learning segments, view personalized recommendations and download project reports.
+
+11. BUSINESS INSIGHTS AND RECOMMENDATIONS
+
+The project provides useful insights into student learning behaviour and course preferences.
+
+Key recommendations:
+
+1. Use student segments to understand different learning patterns.
+2. Suggest courses based on student interests and learning levels.
+3. Highlight highly rated courses to improve course discovery.
+4. Expand course recommendations to provide more variety.
+5. Use dashboard insights to support data-driven decisions.
+
+These recommendations can help online learning platforms improve course discovery and create a more personalized learning experience.
+
+12. LIMITATIONS AND FUTURE SCOPE
+
+12.1 Limitations
+
+1. The recommendations depend on the available student, course and transaction data.
+2. Limited historical data may affect the understanding of long-term learning behaviour.
+3. The current system uses predefined features and weighted scoring for recommendations.
+
+12.2 Future Scope
+
+1. Include more student interaction and learning progress data.
+2. Explore advanced recommendation algorithms.
+3. Update recommendations regularly as student preferences change.
+4. Deploy the dashboard online for wider accessibility.
+5. Improve recommendations using student feedback.
+
+13. CONCLUSION
+
+The EduPro project demonstrates how data science and machine learning can be used to understand student learning behaviour and provide personalized course recommendations.
+
+K-Means and Hierarchical Clustering were used to identify student segments. The improved recommendation method achieved better performance than the original approach, with 71.67% recommendation coverage.
+
+The Streamlit dashboard presents student insights, cluster analysis and course recommendations in an interactive format.
+
+Overall, the project provides a data-driven approach to improving course discovery and supporting personalized learning on online education platforms.
+
+14. REFERENCES
+
+1. Python Software Foundation – Python Documentation: https://docs.python.org/3/
+2. Pandas – Official Documentation: https://pandas.pydata.org/docs/
+3. NumPy – Official Documentation: https://numpy.org/doc/
+4. Scikit-learn – Machine Learning Documentation: https://scikit-learn.org/stable/
+5. Streamlit – Official Documentation: https://docs.streamlit.io/
+
+These resources were referred to during the development of the EduPro project.

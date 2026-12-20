@@ -58,8 +58,9 @@ def load_data():
     student_features = pd.read_csv(
         os.path.join(OUTPUT_DIR, "EduPro_Training_Student_Features.csv")
      )
-    users = pd.read_excel("EduPro Online Platform.xlsx", sheet_name="Users")
-    print(users.columns.tolist())
+    users = pd.read_csv(
+    os.path.join(OUTPUT_DIR, "EduPro_User_Profiles.csv")
+     )
     
 
     return recommendations, comparison, student_features, users
